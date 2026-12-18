@@ -1,0 +1,605 @@
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-18 03:06:36.388598][UC][W] No version-specific vLLM patches available for vLLM 0.34.0. Versions applicable for UCM patches: 0.11.0, 0.17.0, 0.18.0, 0.19.1, 0.20.2, 0.21.0, 0.22.1, 0.23.0, 0.24.0, 0.25.1, 0.26.0, 0.27.0, 0.27.1, 0.28.0, 0.30.0. [29697,29697][apply_patch.py:223,apply_all_patches]
+[2026-12-18 03:06:36.389290][UC][I] Detected vLLM version: 0.34.0 (normalized: 0.34.0) [29697,29697][apply_patch.py:229,apply_all_patches]
+[2026-12-18 03:06:36.389833][UC][I] Detected vllm-ascend version: 0.34.0rc1 (normalized: 0.34.0) [29697,29697][apply_patch.py:233,apply_all_patches]
+[2026-12-18 03:06:36.389865][UC][I] UCM patching vllm for load-failure recovery... [29697,29697][apply_patch.py:297,apply_all_patches]
+[2026-12-18 03:06:36.390049][UC][I] UCM patching vllm Model Runner V2 preemption order... [29697,29697][apply_patch.py:301,apply_all_patches]
+[2026-12-18 03:06:36.390464][UC][I] UCM patching vllm for EngineCore startup-failure worker shutdown... [29697,29697][apply_patch.py:305,apply_all_patches]
+[2026-12-18 03:06:36.390832][UC][I] UCM patching vllm-ascend bind_memory to no-op... [29697,29697][apply_patch.py:316,apply_all_patches]
+[2026-12-18 03:06:36.390959][UC][I] UCM patching vllm-ascend CPU binding (fixed impl)... [29697,29697][apply_patch.py:328,apply_all_patches]
+[2026-12-18 03:06:36.401757][UC][I] UCM patching vllm-ascend for chunked-prefill alignment... [29697,29697][apply_patch.py:427,apply_all_patches]
+[2026-12-18 03:06:36.675489][UC][I] UCM patching vllm-ascend EAGLE group flags... [29697,29697][apply_patch.py:430,apply_all_patches]
+[2026-12-18 03:06:36.676737][UC][I] UCM patch initialization completed! [29697,29697][apply_patch.py:450,apply_all_patches]
+[2026-12-18 03:06:42.394503][UC][I] UCM patched EngineCore.__init__ for startup-failure worker shutdown [29697,29697][engine_core_startup_shutdown_patch.py:78,patch_engine_core_init]
+(APIServer pid=29697) INFO 12-18 03:06:43 [startup.py:38] 
+(APIServer pid=29697) INFO 12-18 03:06:43 [startup.py:38]        █     █     █▄   ▄█
+(APIServer pid=29697) INFO 12-18 03:06:43 [startup.py:38]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.34.0
+(APIServer pid=29697) INFO 12-18 03:06:43 [startup.py:38]   █▄█▀ █     █     █     █  model   /share/models/DeepSeek-V4.1-Flash-1017
+(APIServer pid=29697) INFO 12-18 03:06:43 [startup.py:38]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=29697) INFO 12-18 03:06:43 [startup.py:38] 
+(APIServer pid=29697) INFO 12-18 03:06:43 [startup.py:96] non-default args: {'model_tag': '/share/models/DeepSeek-V4.1-Flash-1017', 'host': '0.0.0.0', 'port': 7101, 'model': '/share/models/DeepSeek-V4.1-Flash-1017', 'tokenizer_mode': 'deepseek_v41', 'trust_remote_code': True, 'seed': 1024, 'max_model_len': 1048576, 'quantization': 'deepseek_v4_fp8', 'served_model_name': ['dsv41'], 'renderer_num_workers': 4, 'safetensors_load_strategy': 'lazy', 'reasoning_parser': 'deepseek_v41', 'data_parallel_size': 8, 'data_parallel_rank': 1, 'data_parallel_size_local': 1, 'data_parallel_address': '7.248.102.82', 'data_parallel_rpc_port': 12321, 'enable_expert_parallel': True, 'block_size': 128, 'gpu_memory_utilization': 0.92, 'enable_prefix_caching': False, 'swa_bounded_replay': False, 'max_num_batched_tokens': 512, 'max_num_seqs': 72, 'speculative_config': {'method': 'dspark', 'num_speculative_tokens': 5}, 'kv_transfer_config': KVTransferConfig(kv_connector='UCMConnector', engine_id='3c67388f-a285-4219-b9d0-6cc3d9262160', kv_buffer_device='npu', kv_role='kv_both', kv_port=14579, kv_connector_extra_config={'UCM_CONFIG_FILE': '/share/z00994263/ucm-profiler/examples/deploy/a5/ucm/ucm_config_d.yaml'}, kv_connector_module_path='ucm.integration.vllm.ucm_connector', enable_permute_local_kv=False, kv_load_failure_policy='fail'), 'compilation_config': {'mode': None, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'vllm_ascend.compilation.compiler_interface.AscendCompiler', 'custom_ops': [], 'ir_enable_torch_wrap': None, 'splitting_ops': None, 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': None, 'compile_ranges_endpoints': None, 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_DECODE_ONLY: (2, 0)>, 'use_breakable_cudagraph': None, 'cudagraph_num_of_warmups': 0, 'cudagraph_capture_sizes': None, 'prefill_cudagraph_capture_token_sizes': None, 'max_prefill_cudagraph_capture_tokens': None, 'decode_cudagraph_capture_request_sizes': None, 'max_decode_cudagraph_capture_requests': None, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': None, 'pass_config': {}, 'max_cudagraph_capture_size': None, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': None, 'static_all_moe_layers': []}, 'engram_config': EngramConfig(cpu_offload=True, disk_offload=False, embedding_across_dp=False, dp_shared_memory=True, use_thp=False), 'additional_config': {'multistream_overlap_shared_expert': False, 'enable_fused_mc2': 3, 'combine_quant_mode': 4}}
+(APIServer pid=29697) WARNING 12-18 03:06:43 [interface.py:1487] VLLM_USE_V2_MODEL_RUNNER=1 is redundant and can be unset: Model Runner V1 has been removed.
+(APIServer pid=29697) WARNING 12-18 03:06:43 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_DETECT_MULTI_IP
+(APIServer pid=29697) WARNING 12-18 03:06:43 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_USE_NETIF
+(APIServer pid=29697) WARNING 12-18 03:06:43 [interface.py:1500] Unknown vLLM environment variable detected: VLLM_NETWORK_INTERFACE
+(APIServer pid=29697) INFO 12-18 03:06:43 [config.py:1016] Detected quantization_config.scale_fmt=ue8m0; enabling UE8M0 for DeepGEMM.
+(APIServer pid=29697) INFO 12-18 03:06:43 [model.py:761] Resolved architecture: DeepseekV41ForCausalLM
+(APIServer pid=29697) INFO 12-18 03:06:43 [model.py:2214] Using max model len 1048576
+[fastokens] patch_transformers: successfully patched transformers v5.19.0
+(APIServer pid=29697) INFO 12-18 03:06:46 [model.py:761] Resolved architecture: DeepseekV41ForCausalLM
+(APIServer pid=29697) INFO 12-18 03:06:46 [model.py:2214] Using max model len 1048576
+[fastokens] patch_transformers: already patched.
+(APIServer pid=29697) INFO 12-18 03:06:49 [scheduler.py:354] Chunked prefill is enabled with max_num_batched_tokens=512.
+(APIServer pid=29697) INFO 12-18 03:06:49 [vllm.py:1429] Resolved Engram configuration: EngramConfig(cpu_offload=True, disk_offload=False, embedding_across_dp=False, dp_shared_memory=True, use_thp=False)
+(APIServer pid=29697) INFO 12-18 03:06:49 [vllm.py:1644] Disabling NCCL for DP synchronization when using async scheduling.
+(APIServer pid=29697) INFO 12-18 03:06:49 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+(APIServer pid=29697) WARNING 12-18 03:06:49 [vllm.py:2282] max_num_scheduled_tokens is set to 512 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+[2026-12-18 03:06:49.485409][UC][I] Loaded UCM config from /share/z00994263/ucm-profiler/examples/deploy/a5/ucm/ucm_config_d.yaml [29697,29697][utils.py:55,load_ucm_config_from_yaml]
+[2026-12-18 03:06:49.485471][UC][I] Using UCM with config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [29697,29697][utils.py:107,get_config]
+(APIServer pid=29697) WARNING 12-18 03:06:49 [vllm.py:2588] cudagraph_capture_sizes and max_cudagraph_capture_size are deprecated. Set the token counts of prefill CUDA graphs with prefill_cudagraph_capture_token_sizes or max_prefill_cudagraph_capture_tokens, and the request counts of decode CUDA graphs with decode_cudagraph_capture_request_sizes or max_decode_cudagraph_capture_requests.
+(APIServer pid=29697) WARNING 12-18 03:06:49 [platform.py:1048] GPU-specific parameter is not supported on Ascend. parameter=disable_cascade_attn, value=True, action: resetting to False.
+(APIServer pid=29697) WARNING 12-18 03:06:49 [platform.py:1107] Speculative quantization is set but Ascend automatically uses the main model's quantization method. parameter=quantization, action: resetting to None. 
+(APIServer pid=29697) INFO 12-18 03:06:49 [ascend_config.py:863] FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
+[2026-12-18 03:06:49.645336][UC][I] UCM V2 preemption order patch applied: handle_preemptions runs before GPUModelRunner.execute_model updates KV blocks [29697,29697][v2_preemption_order_patch.py:51,patch_v2_preemption_order]
+(APIServer pid=29697) WARNING 12-18 03:06:51 [patch_triton.py:69] NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/vllm-workspace/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
+[2026-12-18 03:06:51.061276][UC][W] Skip mamba copy order patch: do_mamba_copy_block not found [29697,29697][mamba_copy_order_patch.py:40,patch_mamba_copy_order]
+(APIServer pid=29697) WARNING 12-18 03:06:51 [warnings.py:112] /usr/local/python3.12.13/lib/python3.12/site-packages/fla_npu/__init__.py:296: RuntimeWarning: fla_npu: normalized package-local ASCEND_CUSTOM_OPP_PATH entries to overlay-first vendor order and removed legacy OPP-root/op_api-lib entries.
+(APIServer pid=29697) INFO 12-18 03:06:51 [platform.py:2035] Set PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+(APIServer pid=29697) INFO 12-18 03:06:51 [vllm.py:2961] EC/KV consumer: accepting pre-computed-embedding inputs, which this role is sent by definition.
+(APIServer pid=29697) INFO 12-18 03:06:51 [vllm.py:2965] EC/KV consumer: pre-computed-embedding inputs may omit the embedding tensor.
+(APIServer pid=29697) INFO 12-18 03:06:51 [compilation.py:393] Enabled custom fusions: norm_quant, act_quant
+(APIServer pid=29697) INFO 12-18 03:06:51 [numa_utils.py:575] Automatic NUMA binding unavailable on this host; starting unbound. Enable debug logging for the skip reason.
+(APIServer pid=29697) INFO 12-18 03:06:51 [base.py:283] Multi-modal warmup completed in 0.058s
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-18 03:06:55.196763][UC][W] No version-specific vLLM patches available for vLLM 0.34.0. Versions applicable for UCM patches: 0.11.0, 0.17.0, 0.18.0, 0.19.1, 0.20.2, 0.21.0, 0.22.1, 0.23.0, 0.24.0, 0.25.1, 0.26.0, 0.27.0, 0.27.1, 0.28.0, 0.30.0. [30420,30420][apply_patch.py:223,apply_all_patches]
+[2026-12-18 03:06:55.197447][UC][I] Detected vLLM version: 0.34.0 (normalized: 0.34.0) [30420,30420][apply_patch.py:229,apply_all_patches]
+[2026-12-18 03:06:55.197959][UC][I] Detected vllm-ascend version: 0.34.0rc1 (normalized: 0.34.0) [30420,30420][apply_patch.py:233,apply_all_patches]
+[2026-12-18 03:06:55.197990][UC][I] UCM patching vllm for load-failure recovery... [30420,30420][apply_patch.py:297,apply_all_patches]
+[2026-12-18 03:06:55.198163][UC][I] UCM patching vllm Model Runner V2 preemption order... [30420,30420][apply_patch.py:301,apply_all_patches]
+[2026-12-18 03:06:55.198559][UC][I] UCM patching vllm for EngineCore startup-failure worker shutdown... [30420,30420][apply_patch.py:305,apply_all_patches]
+[2026-12-18 03:06:55.198924][UC][I] UCM patching vllm-ascend bind_memory to no-op... [30420,30420][apply_patch.py:316,apply_all_patches]
+[2026-12-18 03:06:55.199057][UC][I] UCM patching vllm-ascend CPU binding (fixed impl)... [30420,30420][apply_patch.py:328,apply_all_patches]
+[2026-12-18 03:06:55.209328][UC][I] UCM patching vllm-ascend for chunked-prefill alignment... [30420,30420][apply_patch.py:427,apply_all_patches]
+[2026-12-18 03:06:55.478577][UC][I] UCM patching vllm-ascend EAGLE group flags... [30420,30420][apply_patch.py:430,apply_all_patches]
+[2026-12-18 03:06:55.479833][UC][I] UCM patch initialization completed! [30420,30420][apply_patch.py:450,apply_all_patches]
+[2026-12-18 03:07:00.312518][UC][I] UCM patched EngineCore.__init__ for startup-failure worker shutdown [30420,30420][engine_core_startup_shutdown_patch.py:78,patch_engine_core_init]
+INFO 12-18 03:07:01 [logger.py:158] [vllm-ascend] - [ascend_log] applied level=INFO debug=[] modules={}
+(EngineCore_DP1 pid=30420) INFO 12-18 03:07:08 [__init__.py:113] Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
+(EngineCore_DP1 pid=30420) INFO 12-18 03:07:08 [__init__.py:113] Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
+(EngineCore_DP1 pid=30420) INFO 12-18 03:07:08 [__init__.py:113] Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
+(EngineCore_DP1 pid=30420) INFO 12-18 03:07:08 [core.py:153] Initializing a V1 LLM engine (v0.34.0) with config: model='/share/models/DeepSeek-V4.1-Flash-1017', speculative_config=SpeculativeConfig(method='dspark', model='/share/models/DeepSeek-V4.1-Flash-1017', num_spec_tokens=5), tokenizer='/share/models/DeepSeek-V4.1-Flash-1017', skip_tokenizer_init=False, tokenizer_mode=deepseek_v41, revision=None, tokenizer_revision=None, trust_remote_code=True, dtype=torch.bfloat16, max_seq_len=1048576, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=8, decode_context_parallel_size=1, dcp_comm_backend=ag_rs, disable_custom_all_reduce=True, quantization=deepseek_v4_fp8, quantization_config=None, enforce_eager=False, aux_output_config=AuxOutputConfig(enable_return_routed_experts=False, max_bytes=None), kv_cache_dtype=auto, device_config=npu, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='deepseek_v41', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, per_request_spec_decode_metrics='none', kv_cache_metrics=False, kv_cache_metrics_sample=0.01, custom_histogram_buckets=None, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False, enable_mfu_metrics=False, enable_mm_processor_stats=False, enable_logging_iteration_details=False, jit_monitor_mode='warn', jit_monitor_verbose=False), seed=1024, served_model_name=dsv41, enable_prefix_caching=False, enable_chunked_prefill=True, pooler_config=None, compilation_config={'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'vllm_ascend.compilation.compiler_interface.AscendCompiler', 'custom_ops': ['all', '+quant_fp8'], 'ir_enable_torch_wrap': False, 'splitting_ops': [], 'compile_mm_encoder': False, 'cudagraph_mm_encoder': False, 'encoder_cudagraph_token_budgets': [], 'encoder_cudagraph_max_token_budget': 5120, 'encoder_cudagraph_max_vision_items_per_batch': 0, 'encoder_cudagraph_max_frames_per_batch': None, 'cudagraph_decoder_replay': True, 'decoder_replay_cudagraph_capture_sizes': [], 'decoder_replay_trim_threshold': 768, 'compile_sizes': [], 'compile_ranges_endpoints': [512], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'size_asserts': False, 'alignment_asserts': False, 'scalar_asserts': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_DECODE_ONLY: (2, 0)>, 'use_breakable_cudagraph': False, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 6, 8, 12, 16, 18, 24, 32, 36, 40, 42, 48, 56, 60, 64, 66, 72, 80, 84, 88, 90, 96, 104, 108, 112, 114, 120, 128, 132, 136, 138, 144, 152, 156, 160, 162, 168, 176, 180, 184, 186, 192, 200, 204, 208, 210, 216, 224, 228, 232, 234, 240, 248, 252, 256, 258, 272, 276, 288, 304, 306, 320, 324, 336, 352, 354, 368, 372, 384, 400, 402, 416, 420, 432], 'prefill_cudagraph_capture_token_sizes': [1, 2, 4, 6, 8, 12, 16, 18, 24, 32, 36, 40, 42, 48, 56, 60, 64, 66, 72, 80, 84, 88, 90, 96, 104, 108, 112, 114, 120, 128, 132, 136, 138, 144, 152, 156, 160, 162, 168, 176, 180, 184, 186, 192, 200, 204, 208, 210, 216, 224, 228, 232, 234, 240, 248, 252, 256, 258, 272, 276, 288, 304, 306, 320, 324, 336, 352, 354, 368, 372, 384, 400, 402, 416, 420, 432], 'max_prefill_cudagraph_capture_tokens': 432, 'decode_cudagraph_capture_request_sizes': [1, 2, 3, 4, 6, 7, 8, 10, 11, 12, 14, 15, 16, 18, 19, 20, 22, 23, 24, 26, 27, 28, 30, 31, 32, 34, 35, 36, 38, 39, 40, 42, 43, 46, 48, 51, 54, 56, 59, 62, 64, 67, 70, 72], 'max_decode_cudagraph_capture_requests': 72, 'max_decode_cudagraph_capture_tokens': None, 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': True, 'fuse_act_quant': True, 'fuse_attn_quant': False, 'fuse_allreduce_rms': False, 'enable_qk_norm_rope_fusion': False, 'fuse_rope_kvcache_cat_mla': False, 'fuse_act_padding': False, 'fuse_qk_norm_rope_kvcache': False}, 'max_cudagraph_capture_size': 432, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False, 'assume_32_bit_indexing': False}, 'local_cache_dir': None, 'fast_moe_cold_start': False, 'static_all_moe_layers': []}, kernel_config=KernelConfig(ir_op_priority=IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native']), enable_flashinfer_autotune=True, enable_rocm_segmented_attn_autotune=False, enable_rocm_aiter_gemm_warmup=False, enable_cutedsl_warmup=True, enable_jit_warmup=True, monokernel=False, moe_backend='auto', sparse_indexer_topk_backend='auto', linear_backend='auto', linear_backend_per_quant=None, rdna_hybrid_w4a16_prefill_dequant='disable')
+(EngineCore_DP1 pid=30420) INFO 12-18 03:07:08 [multiproc_executor.py:191] DP group leader: node_rank=0, node_rank_within_dp=0, master_addr=127.0.0.1, mq_connect_ip=7.248.102.82 (local), world_size=1, local_world_size=1
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:13: FutureWarning: triton.language.extra.cann.extension.atan2 is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.atan2 instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.atan2")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:35: FutureWarning: triton.language.extra.cann.extension.isfinited is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.isfinited instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.isfinited")
+/usr/local/python3.12.13/lib/python3.12/site-packages/triton/language/extra/cann/extension/math_ops.py:49: FutureWarning: triton.language.extra.cann.extension.finitef is deprecated and will be removed in the next release; use triton.language.extra.cann.libdevice.finitef instead.
+  @_deprecated(replacement="triton.language.extra.cann.libdevice.finitef")
+[2026-12-18 03:07:11.650666][UC][W] No version-specific vLLM patches available for vLLM 0.34.0. Versions applicable for UCM patches: 0.11.0, 0.17.0, 0.18.0, 0.19.1, 0.20.2, 0.21.0, 0.22.1, 0.23.0, 0.24.0, 0.25.1, 0.26.0, 0.27.0, 0.27.1, 0.28.0, 0.30.0. [31097,31097][apply_patch.py:223,apply_all_patches]
+[2026-12-18 03:07:11.651390][UC][I] Detected vLLM version: 0.34.0 (normalized: 0.34.0) [31097,31097][apply_patch.py:229,apply_all_patches]
+[2026-12-18 03:07:11.651962][UC][I] Detected vllm-ascend version: 0.34.0rc1 (normalized: 0.34.0) [31097,31097][apply_patch.py:233,apply_all_patches]
+[2026-12-18 03:07:11.651994][UC][I] UCM patching vllm for load-failure recovery... [31097,31097][apply_patch.py:297,apply_all_patches]
+[2026-12-18 03:07:11.652189][UC][I] UCM patching vllm Model Runner V2 preemption order... [31097,31097][apply_patch.py:301,apply_all_patches]
+[2026-12-18 03:07:11.652660][UC][I] UCM patching vllm for EngineCore startup-failure worker shutdown... [31097,31097][apply_patch.py:305,apply_all_patches]
+[2026-12-18 03:07:11.653090][UC][I] UCM patching vllm-ascend bind_memory to no-op... [31097,31097][apply_patch.py:316,apply_all_patches]
+[2026-12-18 03:07:11.653227][UC][I] UCM patching vllm-ascend CPU binding (fixed impl)... [31097,31097][apply_patch.py:328,apply_all_patches]
+[2026-12-18 03:07:11.663601][UC][I] UCM patching vllm-ascend for chunked-prefill alignment... [31097,31097][apply_patch.py:427,apply_all_patches]
+[2026-12-18 03:07:11.933942][UC][I] UCM patching vllm-ascend EAGLE group flags... [31097,31097][apply_patch.py:430,apply_all_patches]
+[2026-12-18 03:07:11.935201][UC][I] UCM patch initialization completed! [31097,31097][apply_patch.py:450,apply_all_patches]
+[2026-12-18 03:07:17.323587][UC][I] UCM patched EngineCore.__init__ for startup-failure worker shutdown [31097,31097][engine_core_startup_shutdown_patch.py:78,patch_engine_core_init]
+(VllmWorker-0 pid=31097) INFO 12-18 03:07:18 [__init__.py:113] Registered model loader `<class 'vllm_ascend.model_loader.bigtensorloader.bigtensorloader.BigTensorLoader'>` with load format `bigtensorloader`
+(VllmWorker-0 pid=31097) INFO 12-18 03:07:18 [__init__.py:113] Registered model loader `<class 'vllm_ascend.model_loader.netloader.netloader.ModelNetLoaderElastic'>` with load format `netloader`
+(VllmWorker-0 pid=31097) INFO 12-18 03:07:18 [__init__.py:113] Registered model loader `<class 'vllm_ascend.model_loader.rfork.rfork_loader.RForkModelLoader'>` with load format `rfork`
+[2026-12-18 03:07:18.803865][UC][I] UCM V2 preemption order patch applied: handle_preemptions runs before GPUModelRunner.execute_model updates KV blocks [31097,31097][v2_preemption_order_patch.py:51,patch_v2_preemption_order]
+(VllmWorker-0 pid=31097) WARNING 12-18 03:07:18 [cache.py:143] The kv-cache-dtype 'fp8' already exists and will be overwritten by handler <class 'vllm_ascend.core.kv_cache_dtype_handlers.Fp8AscendHandler'>.
+[2026-12-18 03:07:18.851174][UC][I] UCM bind_memory patch applied: CpuAlloc.bind_memory is now a no-op [31097,31097][bind_memory_patch.py:29,patch_bind_memory]
+(VllmWorker-0 pid=31097) INFO 12-18 03:07:18 [cpu_binding_affinity_patch.py:341] UCM CPU binding patch applied: CpuAlloc.allocate/print_plan/bind_threads
+[W1218 03:07:18.698919552 OptionRegister.cpp:95] Warning: Current device only support allow_internal_format=False, the requested value True is invalid and has been reverted to False. (function operator())
+(VllmWorker-0 pid=31097) WARNING 12-18 03:07:20 [patch_triton.py:69] NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/vllm-workspace/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
+[2026-12-18 03:07:20.271724][UC][W] Skip mamba copy order patch: do_mamba_copy_block not found [31097,31097][mamba_copy_order_patch.py:40,patch_mamba_copy_order]
+INFO 12-18 03:07:20 [logger.py:158] [vllm-ascend] - [ascend_log] applied level=INFO debug=[] modules={}
+(VllmWorker-0 pid=31097) INFO 12-18 03:07:20 [ascend_config.py:863] FlashComm1 is disabled. Using flashinfer_all2allv as the all2all backend.
+(Worker pid=31097) INFO 12-18 03:07:23 [parallel_state.py:1935] world_size=8 rank=1 local_rank=0 distributed_init_method=tcp://7.248.102.82:39957 backend=hccl
+[Gloo] Rank 1 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 0 is connected to 0 peer ranks. Expected number of connected peer ranks is : 0
+[Gloo] Rank 1 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+[Gloo] Rank 1 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+(Worker pid=31097) INFO 12-18 03:07:24 [parallel_state.py:2394] rank 1 in world size 8 is assigned as DP rank 1, PP rank 0, PCP rank 0, TP rank 0, ETP rank 0, EP rank 1, EPLB rank N/A
+[Gloo] Rank 1 is connected to 7 peer ranks. Expected number of connected peer ranks is : 7
+(Worker pid=31097) INFO 12-18 03:07:24 [utils.py:179] Wrapping torch.cuda with torch.npu.
+INFO 12-18 03:07:25 [config.py:732] [vllm-ascend] [observability] - [runtime_config] worker leader persisted path=/share/z00994263/logs/ucm/D/runtime/config/runtime_config.json explicit_path=False (overwrote)
+INFO 12-18 03:07:25 [queue.py:78] [vllm-ascend] [observability] - [runtime_guard] action worker started name=runtime-guard-actions maxsize=64
+INFO 12-18 03:07:25 [bus_worker.py:109] [vllm-ascend] [observability] - [runtime_guard] bus worker started name=runtime-guard-bus
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:25 [model_runner.py:412] Loading model from scratch...
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:25 [interface.py:439] Using default backend AttentionBackendEnum.TORCH_SDPA for vit attention
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:25 [mm_encoder_attention.py:372] Using AttentionBackendEnum.TORCH_SDPA for MMEncoderAttention.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:25 [expert_map_manager.py:250] [EP Rank 1/8] Expert parallelism is enabled. Expert placement strategy: linear. Local/global number of experts: 48/384. Experts local to global index map: 0->48, 1->49, 2->50, 3->51, 4->52, 5->53, 6->54, 7->55, 8->56, 9->57, 10->58, 11->59, 12->60, 13->61, 14->62, 15->63, 16->64, 17->65, 18->66, 19->67, 20->68, 21->69, 22->70, 23->71, 24->72, 25->73, 26->74, 27->75, 28->76, 29->77, 30->78, 31->79, 32->80, 33->81, 34->82, 35->83, 36->84, 37->85, 38->86, 39->87, 40->88, 41->89, 42->90, 43->91, 44->92, 45->93, 46->94, 47->95.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:25 [quant_config.py:106] DeepSeek V4 expert_dtype resolved to 'fp4'
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:25 [shared_experts.py:303] MegaMoe shared-expert fusion gate passed (A5/MXFP): routed quant type QuantType.W4A8MXFP, fusing the shared expert into the MegaMoe operator (enable_fused_mc2=3).
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:31 [npu.py:351] Shared Engram registration start rank=1 layer=1 table=codes bytes=98305579008 shm=psm_13989df5
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:34 [npu.py:360] Shared Engram registration end rank=1 layer=1 table=codes bytes=98305579008 shm=psm_13989df5 elapsed=3.001468s rc=0
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:34 [npu.py:351] Shared Engram registration start rank=1 layer=1 table=scales bytes=3072049344 shm=psm_475d06a3
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:34 [npu.py:360] Shared Engram registration end rank=1 layer=1 table=scales bytes=3072049344 shm=psm_475d06a3 elapsed=0.100140s rc=0
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:34 [embedding.py:208] Engram table offloaded to registered host memory: 384006168 rows x 256, 94.42 GiB per rank
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:34 [npu.py:351] Shared Engram registration start rank=1 layer=14 table=codes bytes=98308270592 shm=psm_fc4b33fa
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:37 [npu.py:360] Shared Engram registration end rank=1 layer=14 table=codes bytes=98308270592 shm=psm_fc4b33fa elapsed=2.952348s rc=0
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:37 [npu.py:351] Shared Engram registration start rank=1 layer=14 table=scales bytes=3072133456 shm=psm_1a34b2e6
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:37 [npu.py:360] Shared Engram registration end rank=1 layer=14 table=scales bytes=3072133456 shm=psm_1a34b2e6 elapsed=0.100529s rc=0
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:37 [embedding.py:208] Engram table offloaded to registered host memory: 384016682 rows x 256, 94.42 GiB per rank
+[transformers] You are using a model of type `deepseek_v41` to instantiate a model of type ``. This may be expected if you are loading a checkpoint that shares a subset of the architecture (e.g., loading a `sam2_video` checkpoint into `Sam2Model`), but is otherwise not supported and can yield errors. Please verify that the checkpoint is compatible with the model you are instantiating.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:38 [engram.py:395] Built engram token map (129280 -> 99092 ids) for layers (1, 14)
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:38 [compilation.py:1284] Using OOT custom backend for compilation.
+(Worker_DP1_EP1 pid=31097) WARNING 12-18 03:07:39 [compilation.py:1514] Op 'quant_fp8' not present in model, enabling with '+quant_fp8' has no effect
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:39 [base_loader.py:95] Initializing model took 13.607323 seconds
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:07:39 [weight_utils.py:1154] Filesystem type for checkpoints: DTFS. Checkpoint size: 475.25 GiB. Available RAM: 1909.58 GiB.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:54 [default_loader.py:543] Loading weights took 195.43 seconds
+/vllm-workspace/vllm-ascend/vllm_ascend/quantization/methods/w8a8/w8a8_mxfp8.py:882: UserWarning: Cannot create tensor with interal format while allow_internel_format=False, tensor will be created with base format. (Triggered internally at ../torch_npu/csrc/aten/common/TensorFactories.cpp:437.)
+  layer.weight_scale.data = layer.weight_scale.data.view(torch.int32) >> 23 & 0xFF
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:55 [shared_experts.py:675] Fused the shared expert into the A5/MXFP MegaMoe operator (enable_fused_mc2=3, shared quant type QuantType.W8A8MXFP, shared weight dtype torch.float8_e4m3fn).
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:57 [eagle3_utils.py:26] Using Eagle3 auxiliary layers from config: (37, 38, 39)
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:57 [vllm.py:1429] Resolved Engram configuration: EngramConfig(cpu_offload=True, disk_offload=False, embedding_across_dp=False, dp_shared_memory=True, use_thp=False)
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:57 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+(Worker_DP1_EP1 pid=31097) WARNING 12-18 03:10:57 [vllm.py:2282] max_num_scheduled_tokens is set to 512 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+[2026-12-18 03:10:57.610199][UC][I] Loaded UCM config from /share/z00994263/ucm-profiler/examples/deploy/a5/ucm/ucm_config_d.yaml [31097,31097][utils.py:55,load_ucm_config_from_yaml]
+[2026-12-18 03:10:57.610268][UC][I] Using UCM with config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [31097,31097][utils.py:107,get_config]
+INFO 12-18 03:10:57 [config.py:641] [vllm-ascend] [observability] - [runtime_config] bootstrap defaults (+ overlay) path=/share/z00994263/logs/ucm/D/runtime/config/runtime_config.json will_persist=False (overwrites existing file when persisting)
+INFO 12-18 03:10:57 [config.py:548] [vllm-ascend] [observability] - [runtime_config] path=/share/z00994263/logs/ucm/D/runtime/config/runtime_config.json explicit_path=False report_dir=/share/z00994263/logs/ucm/D/runtime/report hot_reload=False persisted=False
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:57 [platform.py:2035] Set PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:57 [vllm.py:2965] EC/KV consumer: pre-computed-embedding inputs may omit the embedding tensor.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:57 [expert_map_manager.py:250] [EP Rank 1/8] Expert parallelism is enabled. Expert placement strategy: linear. Local/global number of experts: 16/128. Experts local to global index map: 0->16, 1->17, 2->18, 3->19, 4->20, 5->21, 6->22, 7->23, 8->24, 9->25, 10->26, 11->27, 12->28, 13->29, 14->30, 15->31.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:57 [compilation.py:1284] Using OOT custom backend for compilation.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:57 [base_loader.py:95] Initializing model took 0.172092 seconds
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:10:57 [weight_utils.py:1154] Filesystem type for checkpoints: DTFS. Checkpoint size: 475.25 GiB. Available RAM: 1909.68 GiB.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:05 [dspark.py:582] Ignoring vision-only router bias while loading the text-only DSpark drafter
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:06 [dspark.py:628] DSpark draft model loaded: 104 params
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:06 [default_loader.py:543] Loading weights took 8.18 seconds
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:07 [moe_comm_method.py:467] CANN MegaMoe sym buffer max_recv_token_num=24576 (auto-computed by the operator) (num_max_tokens_per_rank=512, ep_world_size=8, num_topk=6, expert_per_rank=48).
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:07 [moe_comm_method.py:478] CANN MegaMoe sym-buffer alloc (must match across all EP ranks): ep_rank=1 ep_world=8 global_bs=0
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:07 [moe_comm_method.py:467] CANN MegaMoe sym buffer max_recv_token_num=12288 (auto-computed by the operator) (num_max_tokens_per_rank=512, ep_world_size=8, num_topk=3, expert_per_rank=16).
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:07 [moe_comm_method.py:478] CANN MegaMoe sym-buffer alloc (must match across all EP ranks): ep_rank=1 ep_world=8 global_bs=0
+(Worker_DP1_EP1 pid=31097) WARNING 12-18 03:11:08 [speculator.py:311] Draft model DSparkDeepseekV41ForCausalLM does not support external multimodal embeddings. Embeddings from the target model will not be passed to the drafter; using text-only draft inputs instead.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:08 [model_runner.py:441] Model loading took 46.45 GiB memory and 223.604039 seconds
+(EngineCore_DP1 pid=30420) WARNING 12-18 03:11:08 [torch_utils.py:289] OMP_NUM_THREADS=10 is set; leaving Torch threads at 10 for serving. Multi-threaded torch CPU ops during serving can degrade performance through spin-wait contention and cgroup CPU-quota throttling.
+(EngineCore_DP1 pid=30420) INFO 12-18 03:11:08 [utils.py:419] Using LBNHC KV cache layout.
+[fastokens] patch_transformers: successfully patched transformers v5.19.0
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:12 [encoder_runner.py:131] Encoder cache will be initialized with a budget of 1024 tokens, and profiled with 1 image items of the maximum feature size.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:13 [monitor.py:40] [backbone] Starting torch.compile
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:17 [compiler_interface.py:261] AscendCompiler hash factors: {'torch_npu_version': '2.10.0.post7', 'enable_npugraph_ex': True, 'enable_static_kernel': False, 'enable_super_kernel': False}
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:17 [backends.py:1110] [backbone] Using cache directory: /root/.cache/vllm/torch_compile_cache/92ed7c5579/rank_0_1/backbone for vLLM's torch.compile
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:17 [backends.py:1167] [backbone] Dynamo bytecode transform time: 4.24 s
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:18 [compiler_interface.py:327] npugraph_ex cache miss for key artifact_compile_range_1_512_subgraph_0 (file absent or not saved), recompiling
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:28 [compiler_interface.py:206] Skipping npugraph_ex cache for graph containing Triton kernels (kernel_side_table indices are process-local): /root/.cache/vllm/torch_compile_cache/92ed7c5579/rank_0_1/backbone/artifact_compile_range_1_512_subgraph_0
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:28 [backends.py:314] [backbone] Directly load the compiled graph(s) for compile range (1, 512) from the cache, took 10.081 s
+(Worker_DP1_EP1 pid=31097) WARNING 12-18 03:11:29 [decorators.py:758] [backbone] unable to save AOT compiled function to /root/.cache/vllm/torch_compile_cache/torch_aot_compile/085fa64a33ff59d93a13fd32deedac12bc64cd6be86ee0520b619b2408715bcb/rank_0_1/model: TARGET: <class 'function'> <function current_stream at 0xffff4c76a0c0> torch_npu.npu.utils.current_stream
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:29 [monitor.py:62] [backbone] torch.compile took 16.11 s in total
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:29 [monitor.py:91] [backbone] Initial profiling/warmup run took 0.31 s
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:29 [dp_utils.py:49] Using CPU all reduce to synchronize DP padding between ranks.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:30 [compiler_interface.py:261] AscendCompiler hash factors: {'torch_npu_version': '2.10.0.post7', 'enable_npugraph_ex': True, 'enable_static_kernel': False, 'enable_super_kernel': False}
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:30 [backends.py:1110] [dspark_head] Using cache directory: /root/.cache/vllm/torch_compile_cache/92ed7c5579/rank_0_1/dspark_head for vLLM's torch.compile
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:30 [backends.py:1167] [dspark_head] Dynamo bytecode transform time: 0.11 s
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:30 [compiler_interface.py:370] Loaded npugraph_ex compilation cache from /root/.cache/vllm/torch_compile_cache/92ed7c5579/rank_0_1/dspark_head/artifact_compile_range_1_512_subgraph_0
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:30 [backends.py:314] [dspark_head] Directly load the compiled graph(s) for compile range (1, 512) from the cache, took 0.004 s
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:30 [decorators.py:326] [dspark_head] Directly load AOT compilation from path /root/.cache/vllm/torch_compile_cache/torch_aot_compile/8e3845b3b0eb5fb1c52ee99fe6223aa7291463e4434b25278b05bc80892a046a/rank_0_1/model
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:30 [monitor.py:62] [dspark_head] torch.compile took 0.27 s in total
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:30 [monitor.py:91] [dspark_head] Initial profiling/warmup run took 0.02 s
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:31 [worker.py:837] Available KV cache memory: 33.00 GiB
+(EngineCore_DP1 pid=30420) INFO 12-18 03:11:31 [kv_cache_utils.py:1168] NPU KV cache size: 9,669,050 tokens, Maximum concurrency for 1,048,576 tokens per request: 9.22x
+(EngineCore_DP1 pid=30420) INFO 12-18 03:11:31 [kv_cache_utils.py:861] kv cache group sizes (128, 32, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128, 128)
+(EngineCore_DP1 pid=30420) INFO 12-18 03:11:31 [kv_cache_utils.py:862] kv lcm block sizes 128
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:31 [factory.py:62] Creating v1 connector with name: UCMConnector and engine_id: 3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1
+(Worker_DP1_EP1 pid=31097) WARNING 12-18 03:11:31 [base.py:238] Initializing KVConnectorBase_V1. This API is experimental and subject to change in the future as we iterate the design.
+[2026-12-18 03:11:31.766649][UC][W] [UCM ENV CHECK] ENABLE_UCM_PATCH='1', VLLM_CPU_AFFINITY=None, device_type='npu', role=KVConnectorRole.WORKER, pid=31097 [31097,31097][ucm_connector.py:4506,__init__]
+[2026-12-18 03:11:31.768027][UC][I] Loaded UCM config from /share/z00994263/ucm-profiler/examples/deploy/a5/ucm/ucm_config_d.yaml [31097,31097][utils.py:55,load_ucm_config_from_yaml]
+[2026-12-18 03:11:31.768087][UC][I] Using UCM with config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [31097,31097][utils.py:107,get_config]
+[2026-12-18 03:11:31.915833][UC][I] UCM metrics enabled for vllm_connector: total=428, counters=215, gauges=43, histograms=170 [31097,31097][metrics_config.py:216,setup_ucm_metrics]
+[2026-12-18 03:11:31.920134][UC][I] self.launch_config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [31097,31097][ucm_connector.py:4557,__init__]
+(Worker_DP1_EP1 pid=31097) WARNING 12-18 03:11:31 [base.py:238] Initializing KVConnectorBase_V1. This API is experimental and subject to change in the future as we iterate the design.
+[2026-12-18 03:11:31.932230][UC][I] UCM worker device mapping: local_rank=0, device_id=0 [31097,31097][ucm_connector.py:1823,__init__]
+[2026-12-18 03:11:31.932342][UC][I] NPU device is available. [31097,31097][device.py:843,get_ucm_worker_torch_device]
+[2026-12-18 03:11:31.932384][UC][I] Using kv_connector_extra_config from terminal input [31097,31097][utils.py:96,_load_config]
+[2026-12-18 03:11:31.932416][UC][I] Using UCM with config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [31097,31097][utils.py:107,get_config]
+[2026-12-18 03:11:32.207825][UC][I] max token_block_size of all groups: 128 [31097,31097][hma_connector.py:999,__init__]
+[2026-12-18 03:11:32.207951][UC][I] FAWA UCM groups: excluded=[1], windows=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], replay_tokens=0 [31097,31097][hma_connector.py:1531,_init_group_metas]
+[2026-12-18 03:11:32.484082][UC][I] FAWA dump ownership: tp_rank=0, pcp_rank=0, dump_owner_rank=0/1 [31097,31097][hma_connector.py:1044,__init__]
+[2026-12-18 03:11:32.484175][UC][I] FAWA KV group config: fa_groups=[0], window_groups=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], hash_block_size=128, transient_group_ids=[1], is_v41_layout=True, is_ascend_v41_layout=True, ascend_base_block_size=128, is_ascend_layout=True, group_metas=({'group_id': 0, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 1, 'token_block_size': 32, 'tail_blocks': 0, 'tail_tokens': 0}, {'group_id': 2, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 3, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 4, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 5, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 6, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 7, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 8, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 9, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 10, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 11, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 12, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}) [31097,31097][hma_connector.py:1072,__init__]
+[2026-12-18 03:11:32.484207][UC][I] Init UCM FAWA connector. [31097,31097][hma_connector.py:1083,__init__]
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:32 [speculator.py:461] Attention backend(s) ASCEND_DSA_V41_CACHE cannot update draft decode metadata in place; falling back to rebuilding attention metadata eagerly.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:32 [attn_utils.py:1511] Allocating unified KV cache: 35437031424 bytes
+[2026-12-18 03:11:33.795735][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.795867][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.795968][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.796060][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.796145][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.796225][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.796307][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.796386][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.796572][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.796760][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.796944][UC][I] KV cache group layout: views=4, ptrs=4, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:33.797017][UC][I] KV cache group layout: views=3, ptrs=3, tensor_block_sizes=[1] [31097,31097][hma_connector.py:635,_build_layout]
+[2026-12-18 03:11:35.559284][UC][I] [NUMA] A5 NPU 1 CPU affinity 288-383 maps to NUMA node 3 [31097,31097][device.py:689,_get_topo_numa_node]
+[2026-12-18 03:11:35.559472][UC][W] For external load balancing (launched with --data-parallel-rank) and Dense models (e.g. Qwen3.8-27B), cache_buffer_capacity_gb is the Cache capacity in GiB per DP replica. Set it to 160 / the number of DP replicas on this node. [31097,31097][hma_connector.py:1744,_set_default_shm_buffer_capacity]
+[2026-12-18 03:11:35.559516][UC][I] Cache capacity: configured=16GB, local_dp_size=1, stores_per_dp=2, per_store=8GB, per_replica=True. [31097,31097][cache_config.py:60,configure_cache_capacity]
+[2026-12-18 03:11:35.559637][UC][I] create FAWA FA UcmPipelineStore with config: {'store_pipeline': 'Cache|Posix', 'storage_backends': ['/share/z00994263/ucm-store/fawa_fa'], 'posix_capacity_gb': 25600, 'io_direct': True, 'cache_buffer_capacity_gb': 8, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True, 'tensor_layout': 'hma', 'unique_id': '3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_fa', 'posix_gc_enable': False, 'local_rank_size': 1, 'cache_detected_numa_node': 3, 'cache_fallback_numa_rank': 1, 'device_id': 0, 'gpu_kv_buffer_addrs': [70419064209408], 'gpu_kv_buffer_sizes': [35439128576], 'shard_size': 462848, 'block_size': 462848, 'tensor_count': 4, 'tensor_bytes': 462848} [31097,31097][hma_connector.py:1871,_create_store]
+[2026-12-18 03:11:35.565454][UC][I] Creating connector with name: UcmPipelineStore [31097,31097][factory_v1.py:61,create_connector]
+[2026-12-18 03:11:35.569200][UC][I] Initializing storage backend '/share/z00994263/ucm-store/fawa_fa/': creating shard directories. [31097,31097][backend_manager.cc:195,Setup]
+[2026-12-18 03:11:40.677887][UC][I] AIO engine setup: backends=1, timeoutMs=30000, openConcurrency=32, commitConcurrency=4. [31097,31097][io_engine_aio.h:85,Setup]
+[2026-12-18 03:11:40.677897][UC][I] AIO setup: queueDepth=1024, epollTimeoutMs=10, sweepIntervalMs=100, submitTimeoutMs=30000. [31097,31097][aio_impl.cc:207,Setup]
+[2026-12-18 03:11:40.678065][UC][I] PosixStore-0cd396d7370544e8efb58578acd1025c85e9e935(Release). [31097,31097][posix_store.cc:308,ShowConfig]
+[2026-12-18 03:11:40.678078][UC][I] Set PosixStore::StorageBackends to ["/share/z00994263/ucm-store/fawa_fa"]. [31097,31097][posix_store.cc:309,ShowConfig]
+[2026-12-18 03:11:40.678081][UC][I] Set PosixStore::BackendHealth to interval=10000ms, timeout=3000ms, window=8, threshold=2. [31097,31097][posix_store.cc:310,ShowConfig]
+[2026-12-18 03:11:40.678082][UC][I] Set PosixStore::DeviceId to 0. [31097,31097][posix_store.cc:314,ShowConfig]
+[2026-12-18 03:11:40.678083][UC][I] Set PosixStore::TensorSize to 462848. [31097,31097][posix_store.cc:315,ShowConfig]
+[2026-12-18 03:11:40.678084][UC][I] Set PosixStore::ShardSize to 462848. [31097,31097][posix_store.cc:316,ShowConfig]
+[2026-12-18 03:11:40.678084][UC][I] Set PosixStore::BlockSize to 462848. [31097,31097][posix_store.cc:317,ShowConfig]
+[2026-12-18 03:11:40.678085][UC][I] Set PosixStore::IoEngine to aio. [31097,31097][posix_store.cc:318,ShowConfig]
+[2026-12-18 03:11:40.678086][UC][I] Set PosixStore::IoDirect to true. [31097,31097][posix_store.cc:319,ShowConfig]
+[2026-12-18 03:11:40.678090][UC][I] Set PosixStore::CpuAffinityCores to []. [31097,31097][posix_store.cc:320,ShowConfig]
+[2026-12-18 03:11:40.678090][UC][I] Set PosixStore::DataTransConcurrency to 128. [31097,31097][posix_store.cc:321,ShowConfig]
+[2026-12-18 03:11:40.678091][UC][I] Set PosixStore::LookupConcurrency to 16. [31097,31097][posix_store.cc:322,ShowConfig]
+[2026-12-18 03:11:40.678091][UC][I] Set PosixStore::OpenConcurrency to 32. [31097,31097][posix_store.cc:323,ShowConfig]
+[2026-12-18 03:11:40.678092][UC][I] Set PosixStore::CommitConcurrency to 4. [31097,31097][posix_store.cc:324,ShowConfig]
+[2026-12-18 03:11:40.678093][UC][I] Set PosixStore::TimeoutMs to 30000. [31097,31097][posix_store.cc:325,ShowConfig]
+[2026-12-18 03:11:40.678094][UC][I] Set PosixStore::DataDirShardBytes to 3. [31097,31097][posix_store.cc:326,ShowConfig]
+[2026-12-18 03:11:40.678094][UC][I] Set PosixStore::HotnessTrackerEnable to false. [31097,31097][posix_store.cc:327,ShowConfig]
+[2026-12-18 03:11:40.678096][UC][I] Set PosixStore::BackendIoTimeout to 30000ms across 1 backends. [31097,31097][posix_store.cc:58,Setup]
+[2026-12-18 03:11:40.682543][UC][I] CacheStore-0cd396d7370544e8efb58578acd1025c85e9e935(Release). [31097,31097][global_config.h:209,Show]
+[2026-12-18 03:11:40.682553][UC][I] Set CacheStore::StoreBackend to PosixStore. [31097,31097][global_config.h:210,Show]
+[2026-12-18 03:11:40.682554][UC][I] Set CacheStore::UniqueId to 3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_fa. [31097,31097][global_config.h:212,Show]
+[2026-12-18 03:11:40.682555][UC][I] Set CacheStore::DeviceId to 0. [31097,31097][global_config.h:213,Show]
+[2026-12-18 03:11:40.682560][UC][I] Set CacheStore::TensorSizes to [131072, 131072, 131072, 69632]. [31097,31097][global_config.h:220,Show]
+[2026-12-18 03:11:40.682562][UC][I] Set CacheStore::ShardSize to 462848. [31097,31097][global_config.h:222,Show]
+[2026-12-18 03:11:40.682562][UC][I] Set CacheStore::BlockSize to 462848. [31097,31097][global_config.h:223,Show]
+[2026-12-18 03:11:40.682563][UC][I] Set CacheStore::BufferCapacity to 8GB. [31097,31097][global_config.h:224,Show]
+[2026-12-18 03:11:40.682564][UC][I] Set CacheStore::LoadExclusiveBufferNumber to 1024. [31097,31097][global_config.h:225,Show]
+[2026-12-18 03:11:40.682564][UC][I] Set CacheStore::WaitingQueueDepth to 8192. [31097,31097][global_config.h:226,Show]
+[2026-12-18 03:11:40.682565][UC][I] Set CacheStore::RunningQueueDepth to 524288. [31097,31097][global_config.h:227,Show]
+[2026-12-18 03:11:40.682571][UC][I] Set CacheStore::TimeoutMs to 30000. [31097,31097][global_config.h:228,Show]
+[2026-12-18 03:11:40.682571][UC][I] Set CacheStore::DataSetupTimeoutMs to 600000. [31097,31097][global_config.h:229,Show]
+[2026-12-18 03:11:40.682572][UC][I] Set CacheStore::StreamNumber to 4 (configured=4). [31097,31097][global_config.h:230,Show]
+[2026-12-18 03:11:40.682573][UC][I] Set CacheStore::CacheSdmaDirect to false. [31097,31097][global_config.h:232,Show]
+[2026-12-18 03:11:40.682573][UC][I] Set CacheStore::CacheIOAggregation to false. [31097,31097][global_config.h:233,Show]
+[2026-12-18 03:11:40.682575][UC][I] Set CacheStore::UseGdr to false. [31097,31097][global_config.h:234,Show]
+[2026-12-18 03:11:40.682575][UC][I] Set CacheStore::LocalRankSize to 1. [31097,31097][global_config.h:235,Show]
+[2026-12-18 03:11:40.682576][UC][I] Set CacheStore::NumaBindingEnabled to true. [31097,31097][global_config.h:236,Show]
+[2026-12-18 03:11:40.682577][UC][I] Set CacheStore::DetectedNumaNode to 3. [31097,31097][global_config.h:238,Show]
+[2026-12-18 03:11:40.682578][UC][I] Set CacheStore::FallbackNumaRank to 1. [31097,31097][global_config.h:241,Show]
+[2026-12-18 03:11:40.684554][UC][I] memfd setup: device=0 ranks=1 rank_bytes=8589533184 base_stride=8589533184 host_device=false page_policy=hugetlb-auto first_attempt=hugetlb-1g alignment_bytes=4096 [31097,31097][data_backend_memfd.cc:129,Setup]
+[2026-12-18 03:11:40.684623][UC][W] memfd 1GiB HugeTLB setup failed, falling back to 2MiB HugeTLB: owner=0 device=0 name=ucm_cache2_3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_fa_data_0 bytes=8589533184 status=-50002, mmap failed: errno=12 (Cannot allocate memory) [31097,31097][data_backend_memfd.cc:315,CreateLocalSegment]
+[2026-12-18 03:11:40.684664][UC][W] memfd 2MiB HugeTLB setup failed, falling back to base pages: owner=0 device=0 name=ucm_cache2_3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_fa_data_0 bytes=8589533184 status=-50002, mmap failed: errno=12 (Cannot allocate memory) [31097,31097][data_backend_memfd.cc:323,CreateLocalSegment]
+[2026-12-18 03:11:40.684684][UC][I] cache2 numa preferred: node=3 placement=affinity bytes=8589533184 [31097,31097][numa_policy.cc:227,ApplyPolicyBeforeTouch]
+[2026-12-18 03:11:44.778918][UC][I] memfd page backing ready: owner=0 device=0 actual=base page_bytes=4096 pages=2097054 bytes=8589533184 thp_advice=none [31097,31097][data_backend_memfd.cc:341,CreateLocalSegment]
+[2026-12-18 03:11:45.088731][UC][I] memfd local segment: owner=0 device=0 name=ucm_cache2_3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_fa_data_0 bytes=8589533184 host_device=false [31097,31097][data_backend_memfd.cc:147,BindLocal]
+[2026-12-18 03:11:45.124047][UC][I] Started store health breaker(pipeline/1:CacheStore). [31097,31097][health_breaker_store.cc:60,Start]
+[2026-12-18 03:11:45.278659][UC][I] [NUMA] A5 NPU 1 CPU affinity 288-383 maps to NUMA node 3 [31097,31097][device.py:689,_get_topo_numa_node]
+[2026-12-18 03:11:45.278837][UC][I] Cache capacity: configured=16GB, local_dp_size=1, stores_per_dp=2, per_store=8GB, per_replica=True. [31097,31097][cache_config.py:60,configure_cache_capacity]
+[2026-12-18 03:11:45.279011][UC][I] create FAWA WA UcmPipelineStore with config: {'store_pipeline': 'Cache|Posix', 'storage_backends': ['/share/z00994263/ucm-store/fawa_wa'], 'posix_capacity_gb': 25600, 'io_direct': True, 'cache_buffer_capacity_gb': 8, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True, 'tensor_layout': 'hma', 'unique_id': '3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_wa', 'posix_gc_enable': False, 'local_rank_size': 1, 'cache_detected_numa_node': 3, 'cache_fallback_numa_rank': 1, 'cache_load_exclusive_buffer_number': 512, 'device_id': 0, 'gpu_kv_buffer_addrs': [70419064209408], 'gpu_kv_buffer_sizes': [35439128576], 'shard_size': 5021696, 'block_size': 5021696, 'tensor_count': 43, 'tensor_bytes': 5021696} [31097,31097][hma_connector.py:1871,_create_store]
+[2026-12-18 03:11:45.279060][UC][I] Creating connector with name: UcmPipelineStore [31097,31097][factory_v1.py:61,create_connector]
+[2026-12-18 03:11:45.280267][UC][I] Initializing storage backend '/share/z00994263/ucm-store/fawa_wa/': creating shard directories. [31097,31097][backend_manager.cc:195,Setup]
+[2026-12-18 03:11:47.995557][UC][I] AIO engine setup: backends=1, timeoutMs=30000, openConcurrency=32, commitConcurrency=4. [31097,31097][io_engine_aio.h:85,Setup]
+[2026-12-18 03:11:47.995566][UC][I] AIO setup: queueDepth=1024, epollTimeoutMs=10, sweepIntervalMs=100, submitTimeoutMs=30000. [31097,31097][aio_impl.cc:207,Setup]
+[2026-12-18 03:11:47.995723][UC][I] PosixStore-0cd396d7370544e8efb58578acd1025c85e9e935(Release). [31097,31097][posix_store.cc:308,ShowConfig]
+[2026-12-18 03:11:47.995729][UC][I] Set PosixStore::StorageBackends to ["/share/z00994263/ucm-store/fawa_wa"]. [31097,31097][posix_store.cc:309,ShowConfig]
+[2026-12-18 03:11:47.995730][UC][I] Set PosixStore::BackendHealth to interval=10000ms, timeout=3000ms, window=8, threshold=2. [31097,31097][posix_store.cc:310,ShowConfig]
+[2026-12-18 03:11:47.995731][UC][I] Set PosixStore::DeviceId to 0. [31097,31097][posix_store.cc:314,ShowConfig]
+[2026-12-18 03:11:47.995733][UC][I] Set PosixStore::TensorSize to 5021696. [31097,31097][posix_store.cc:315,ShowConfig]
+[2026-12-18 03:11:47.995734][UC][I] Set PosixStore::ShardSize to 5021696. [31097,31097][posix_store.cc:316,ShowConfig]
+[2026-12-18 03:11:47.995735][UC][I] Set PosixStore::BlockSize to 5021696. [31097,31097][posix_store.cc:317,ShowConfig]
+[2026-12-18 03:11:47.995736][UC][I] Set PosixStore::IoEngine to aio. [31097,31097][posix_store.cc:318,ShowConfig]
+[2026-12-18 03:11:47.995737][UC][I] Set PosixStore::IoDirect to true. [31097,31097][posix_store.cc:319,ShowConfig]
+[2026-12-18 03:11:47.995741][UC][I] Set PosixStore::CpuAffinityCores to []. [31097,31097][posix_store.cc:320,ShowConfig]
+[2026-12-18 03:11:47.995741][UC][I] Set PosixStore::DataTransConcurrency to 128. [31097,31097][posix_store.cc:321,ShowConfig]
+[2026-12-18 03:11:47.995742][UC][I] Set PosixStore::LookupConcurrency to 16. [31097,31097][posix_store.cc:322,ShowConfig]
+[2026-12-18 03:11:47.995743][UC][I] Set PosixStore::OpenConcurrency to 32. [31097,31097][posix_store.cc:323,ShowConfig]
+[2026-12-18 03:11:47.995743][UC][I] Set PosixStore::CommitConcurrency to 4. [31097,31097][posix_store.cc:324,ShowConfig]
+[2026-12-18 03:11:47.995743][UC][I] Set PosixStore::TimeoutMs to 30000. [31097,31097][posix_store.cc:325,ShowConfig]
+[2026-12-18 03:11:47.995744][UC][I] Set PosixStore::DataDirShardBytes to 3. [31097,31097][posix_store.cc:326,ShowConfig]
+[2026-12-18 03:11:47.995744][UC][I] Set PosixStore::HotnessTrackerEnable to false. [31097,31097][posix_store.cc:327,ShowConfig]
+[2026-12-18 03:11:47.995745][UC][I] Set PosixStore::BackendIoTimeout to 30000ms across 1 backends. [31097,31097][posix_store.cc:58,Setup]
+[2026-12-18 03:11:47.996145][UC][I] CacheStore-0cd396d7370544e8efb58578acd1025c85e9e935(Release). [31097,31097][global_config.h:209,Show]
+[2026-12-18 03:11:47.996153][UC][I] Set CacheStore::StoreBackend to PosixStore. [31097,31097][global_config.h:210,Show]
+[2026-12-18 03:11:47.996154][UC][I] Set CacheStore::UniqueId to 3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_wa. [31097,31097][global_config.h:212,Show]
+[2026-12-18 03:11:47.996155][UC][I] Set CacheStore::DeviceId to 0. [31097,31097][global_config.h:213,Show]
+[2026-12-18 03:11:47.996159][UC][I] Set CacheStore::TensorSizes to [131072, 131072, 131072, 69632, 131072, 131072, 131072, 69632, 131072, 131072, 131072, 69632, 131072, 131072, 131072, 69632, 131072, 131072, 131072, 69632, 131072, 131072, 131072, 69632, 131072, 131072, 131072, 69632, 131072, 131072, 131072, 69632, 131072, 131072, 131072, 69632, 131072, 131072, 131072, 69632, 131072, 131072, 131072]. [31097,31097][global_config.h:220,Show]
+[2026-12-18 03:11:47.996160][UC][I] Set CacheStore::ShardSize to 5021696. [31097,31097][global_config.h:222,Show]
+[2026-12-18 03:11:47.996161][UC][I] Set CacheStore::BlockSize to 5021696. [31097,31097][global_config.h:223,Show]
+[2026-12-18 03:11:47.996162][UC][I] Set CacheStore::BufferCapacity to 8GB. [31097,31097][global_config.h:224,Show]
+[2026-12-18 03:11:47.996163][UC][I] Set CacheStore::LoadExclusiveBufferNumber to 512. [31097,31097][global_config.h:225,Show]
+[2026-12-18 03:11:47.996163][UC][I] Set CacheStore::WaitingQueueDepth to 8192. [31097,31097][global_config.h:226,Show]
+[2026-12-18 03:11:47.996164][UC][I] Set CacheStore::RunningQueueDepth to 524288. [31097,31097][global_config.h:227,Show]
+[2026-12-18 03:11:47.996167][UC][I] Set CacheStore::TimeoutMs to 30000. [31097,31097][global_config.h:228,Show]
+[2026-12-18 03:11:47.996168][UC][I] Set CacheStore::DataSetupTimeoutMs to 600000. [31097,31097][global_config.h:229,Show]
+[2026-12-18 03:11:47.996168][UC][I] Set CacheStore::StreamNumber to 4 (configured=4). [31097,31097][global_config.h:230,Show]
+[2026-12-18 03:11:47.996170][UC][I] Set CacheStore::CacheSdmaDirect to false. [31097,31097][global_config.h:232,Show]
+[2026-12-18 03:11:47.996171][UC][I] Set CacheStore::CacheIOAggregation to false. [31097,31097][global_config.h:233,Show]
+[2026-12-18 03:11:47.996171][UC][I] Set CacheStore::UseGdr to false. [31097,31097][global_config.h:234,Show]
+[2026-12-18 03:11:47.996172][UC][I] Set CacheStore::LocalRankSize to 1. [31097,31097][global_config.h:235,Show]
+[2026-12-18 03:11:47.996172][UC][I] Set CacheStore::NumaBindingEnabled to true. [31097,31097][global_config.h:236,Show]
+[2026-12-18 03:11:47.996173][UC][I] Set CacheStore::DetectedNumaNode to 3. [31097,31097][global_config.h:238,Show]
+[2026-12-18 03:11:47.996173][UC][I] Set CacheStore::FallbackNumaRank to 1. [31097,31097][global_config.h:241,Show]
+[2026-12-18 03:11:47.996515][UC][I] memfd setup: device=0 ranks=1 rank_bytes=8587100160 base_stride=8587100160 host_device=false page_policy=hugetlb-auto first_attempt=hugetlb-1g alignment_bytes=4096 [31097,31097][data_backend_memfd.cc:129,Setup]
+[2026-12-18 03:11:47.996559][UC][W] memfd 1GiB HugeTLB setup failed, falling back to 2MiB HugeTLB: owner=0 device=0 name=ucm_cache2_3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_wa_data_0 bytes=8587100160 status=-50002, mmap failed: errno=12 (Cannot allocate memory) [31097,31097][data_backend_memfd.cc:315,CreateLocalSegment]
+[2026-12-18 03:11:47.996583][UC][W] memfd 2MiB HugeTLB setup failed, falling back to base pages: owner=0 device=0 name=ucm_cache2_3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_wa_data_0 bytes=8587100160 status=-50002, mmap failed: errno=12 (Cannot allocate memory) [31097,31097][data_backend_memfd.cc:323,CreateLocalSegment]
+[2026-12-18 03:11:47.996602][UC][I] cache2 numa preferred: node=3 placement=affinity bytes=8587100160 [31097,31097][numa_policy.cc:227,ApplyPolicyBeforeTouch]
+[2026-12-18 03:11:52.105406][UC][I] memfd page backing ready: owner=0 device=0 actual=base page_bytes=4096 pages=2096460 bytes=8587100160 thp_advice=none [31097,31097][data_backend_memfd.cc:341,CreateLocalSegment]
+[2026-12-18 03:11:52.388751][UC][I] memfd local segment: owner=0 device=0 name=ucm_cache2_3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_wa_data_0 bytes=8587100160 host_device=false [31097,31097][data_backend_memfd.cc:147,BindLocal]
+[2026-12-18 03:11:52.424212][UC][I] Started store health breaker(pipeline/1:CacheStore). [31097,31097][health_breaker_store.cc:60,Start]
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:52 [kernel_warmup.py:206] JIT kernel warmup starting.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:11:52 [kernel_warmup.py:248] JIT kernel warmup finished in 0.06s.
+(EngineCore_DP1 pid=30420) INFO 12-18 03:12:53 [shm_broadcast.py:878] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation, weight/kv cache quantization).
+(EngineCore_DP1 pid=30420) INFO 12-18 03:13:53 [shm_broadcast.py:878] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation, weight/kv cache quantization).
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:13:56 [speculator.py:167] Capturing model for DSpark speculator...
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:14:00 [model_runner.py:1216] Graph capturing finished in 128 secs, took 4.23 GiB
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:14:00 [worker.py:1144] Free memory on device (90.91/91.75 GiB) on startup. Desired GPU memory utilization is (0.92, 84.41 GiB). Actual usage: 46.45 GiB for weights, 0.34 GiB for peak activation, 4.61 GiB for non-torch memory, 4.23 GiB for NPU graph memory. Replace gpu_memory_utilization with `--kv-cache-memory=30737597603` (28.63 GiB) to fit into requested memory, or `--kv-cache-memory=37719733248` (35.13 GiB) to fully utilize NPU free memory. Current KV cache memory: 33.0 GiB. After warmup: torch reserved memory 84.13 GiB, torch allocated memory 79.89 GiB.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:14:02 [cpu_binding.py:539] [cpu_bind_mode] mode=topo_affinity rank=0 visible_npus=[1]
+(Worker_DP1_EP1 pid=31097) WARNING 12-18 03:14:02 [cpu_binding.py:347] [cpu_bind_ascend_950] uvb_poll_window_thread not found. If running in Docker, start the container with '--pid=host'.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:14:02 [cpu_binding.py:623] The CPU allocation plan is as follows:
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:14:02 [cpu_binding.py:631] Ascend 950 NPU1: worker=[304 305 306 307 308 309 310 311 312 313 314 315 316 317 318 319]
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:14:02 [cpu_binding_affinity_patch.py:267] NPU1: ucm=[]  ucm_health=[]
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:14:02 [cpu_binding.py:794] CPU affinity applied without process-wide NUMA page migration.
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:14:02 [cpu_binding.py:695] [irq] IRQ binding skipped on Ascend 950.
+(EngineCore_DP1 pid=30420) INFO 12-18 03:14:02 [core.py:451] init engine (profile, create kv cache, warmup model) took 173.65 s (compilation: 16.38 s)
+[fastokens] patch_transformers: successfully patched transformers v5.19.0
+(EngineCore_DP1 pid=30420) INFO 12-18 03:14:05 [factory.py:62] Creating v1 connector with name: UCMConnector and engine_id: 3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1
+(EngineCore_DP1 pid=30420) WARNING 12-18 03:14:05 [base.py:238] Initializing KVConnectorBase_V1. This API is experimental and subject to change in the future as we iterate the design.
+[2026-12-18 03:14:05.183084][UC][W] [UCM ENV CHECK] ENABLE_UCM_PATCH='1', VLLM_CPU_AFFINITY=None, device_type='npu', role=KVConnectorRole.SCHEDULER, pid=30420 [30420,30420][ucm_connector.py:4506,__init__]
+[2026-12-18 03:14:05.186737][UC][I] Loaded UCM config from /share/z00994263/ucm-profiler/examples/deploy/a5/ucm/ucm_config_d.yaml [30420,30420][utils.py:55,load_ucm_config_from_yaml]
+[2026-12-18 03:14:05.186797][UC][I] Using UCM with config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [30420,30420][utils.py:107,get_config]
+[2026-12-18 03:14:05.334829][UC][I] UCM metrics enabled for vllm_connector: total=428, counters=215, gauges=43, histograms=170 [30420,30420][metrics_config.py:216,setup_ucm_metrics]
+[2026-12-18 03:14:05.339018][UC][I] self.launch_config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [30420,30420][ucm_connector.py:4557,__init__]
+(EngineCore_DP1 pid=30420) WARNING 12-18 03:14:05 [base.py:238] Initializing KVConnectorBase_V1. This API is experimental and subject to change in the future as we iterate the design.
+[2026-12-18 03:14:05.350521][UC][I] Using kv_connector_extra_config from terminal input [30420,30420][utils.py:96,_load_config]
+[2026-12-18 03:14:05.350568][UC][I] Using UCM with config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [30420,30420][utils.py:107,get_config]
+[2026-12-18 03:14:05.617894][UC][I] max token_block_size of all groups: 128 [30420,30420][hma_connector.py:999,__init__]
+[2026-12-18 03:14:05.618009][UC][I] FAWA UCM groups: excluded=[1], windows=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], replay_tokens=0 [30420,30420][hma_connector.py:1531,_init_group_metas]
+[2026-12-18 03:14:05.879032][UC][I] FAWA dump ownership: tp_rank=0, pcp_rank=0, dump_owner_rank=0/1 [30420,30420][hma_connector.py:1044,__init__]
+[2026-12-18 03:14:05.880781][UC][W] For external load balancing (launched with --data-parallel-rank) and Dense models (e.g. Qwen3.8-27B), cache_buffer_capacity_gb is the Cache capacity in GiB per DP replica. Set it to 160 / the number of DP replicas on this node. [30420,30420][hma_connector.py:1744,_set_default_shm_buffer_capacity]
+[2026-12-18 03:14:05.880820][UC][I] Cache capacity: configured=16GB, local_dp_size=1, stores_per_dp=2, per_store=8GB, per_replica=True. [30420,30420][cache_config.py:60,configure_cache_capacity]
+[2026-12-18 03:14:05.880865][UC][I] create FAWA FA UcmPipelineStore with config: {'store_pipeline': 'Cache|Posix', 'storage_backends': ['/share/z00994263/ucm-store/fawa_fa'], 'posix_capacity_gb': 25600, 'io_direct': True, 'cache_buffer_capacity_gb': 8, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True, 'tensor_layout': 'hma', 'unique_id': '3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_fa', 'posix_gc_enable': False, 'local_rank_size': 1, 'block_size': 462848} [30420,30420][hma_connector.py:1871,_create_store]
+[2026-12-18 03:14:05.883618][UC][I] Creating connector with name: UcmPipelineStore [30420,30420][factory_v1.py:61,create_connector]
+[2026-12-18 03:14:05.885165][UC][I] Initializing storage backend '/share/z00994263/ucm-store/fawa_fa/': creating shard directories. [30420,30420][backend_manager.cc:195,Setup]
+[2026-12-18 03:14:06.605952][UC][I] PosixStore-0cd396d7370544e8efb58578acd1025c85e9e935(Release). [30420,30420][posix_store.cc:308,ShowConfig]
+[2026-12-18 03:14:06.605967][UC][I] Set PosixStore::StorageBackends to ["/share/z00994263/ucm-store/fawa_fa"]. [30420,30420][posix_store.cc:309,ShowConfig]
+[2026-12-18 03:14:06.605969][UC][I] Set PosixStore::BackendHealth to interval=10000ms, timeout=3000ms, window=8, threshold=2. [30420,30420][posix_store.cc:310,ShowConfig]
+[2026-12-18 03:14:06.605970][UC][I] Set PosixStore::DeviceId to -1. [30420,30420][posix_store.cc:314,ShowConfig]
+[2026-12-18 03:14:06.605970][UC][I] Set PosixStore::TensorSize to 0. [30420,30420][posix_store.cc:315,ShowConfig]
+[2026-12-18 03:14:06.605971][UC][I] Set PosixStore::ShardSize to 0. [30420,30420][posix_store.cc:316,ShowConfig]
+[2026-12-18 03:14:06.605972][UC][I] Set PosixStore::BlockSize to 462848. [30420,30420][posix_store.cc:317,ShowConfig]
+[2026-12-18 03:14:06.605975][UC][I] Set PosixStore::IoEngine to aio. [30420,30420][posix_store.cc:318,ShowConfig]
+[2026-12-18 03:14:06.605976][UC][I] Set PosixStore::IoDirect to true. [30420,30420][posix_store.cc:319,ShowConfig]
+[2026-12-18 03:14:06.605976][UC][I] Set PosixStore::CpuAffinityCores to []. [30420,30420][posix_store.cc:320,ShowConfig]
+[2026-12-18 03:14:06.605977][UC][I] Set PosixStore::DataTransConcurrency to 128. [30420,30420][posix_store.cc:321,ShowConfig]
+[2026-12-18 03:14:06.605977][UC][I] Set PosixStore::LookupConcurrency to 16. [30420,30420][posix_store.cc:322,ShowConfig]
+[2026-12-18 03:14:06.605978][UC][I] Set PosixStore::OpenConcurrency to 32. [30420,30420][posix_store.cc:323,ShowConfig]
+[2026-12-18 03:14:06.605979][UC][I] Set PosixStore::CommitConcurrency to 4. [30420,30420][posix_store.cc:324,ShowConfig]
+[2026-12-18 03:14:06.605979][UC][I] Set PosixStore::TimeoutMs to 30000. [30420,30420][posix_store.cc:325,ShowConfig]
+[2026-12-18 03:14:06.605980][UC][I] Set PosixStore::DataDirShardBytes to 3. [30420,30420][posix_store.cc:326,ShowConfig]
+[2026-12-18 03:14:06.605980][UC][I] Set PosixStore::HotnessTrackerEnable to true. [30420,30420][posix_store.cc:327,ShowConfig]
+[2026-12-18 03:14:06.605983][UC][I] Set PosixStore::BackendIoTimeout to 30000ms across 1 backends. [30420,30420][posix_store.cc:58,Setup]
+[2026-12-18 03:14:06.607426][UC][I] CacheStore-0cd396d7370544e8efb58578acd1025c85e9e935(Release). [30420,30420][global_config.h:209,Show]
+[2026-12-18 03:14:06.607433][UC][I] Set CacheStore::StoreBackend to PosixStore. [30420,30420][global_config.h:210,Show]
+[2026-12-18 03:14:06.607434][UC][I] Set CacheStore::UniqueId to 3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_fa. [30420,30420][global_config.h:212,Show]
+[2026-12-18 03:14:06.607436][UC][I] Set CacheStore::DeviceId to -1. [30420,30420][global_config.h:213,Show]
+[2026-12-18 03:14:06.607437][UC][I] Set CacheStore::TensorSizes to []. [30420,30420][global_config.h:216,Show]
+[2026-12-18 03:14:06.607438][UC][I] Set CacheStore::ShardSize to 0. [30420,30420][global_config.h:222,Show]
+[2026-12-18 03:14:06.607438][UC][I] Set CacheStore::BlockSize to 462848. [30420,30420][global_config.h:223,Show]
+[2026-12-18 03:14:06.607439][UC][I] Set CacheStore::BufferCapacity to 8GB. [30420,30420][global_config.h:224,Show]
+[2026-12-18 03:14:06.607440][UC][I] Set CacheStore::LoadExclusiveBufferNumber to 1024. [30420,30420][global_config.h:225,Show]
+[2026-12-18 03:14:06.607444][UC][I] Set CacheStore::WaitingQueueDepth to 8192. [30420,30420][global_config.h:226,Show]
+[2026-12-18 03:14:06.607444][UC][I] Set CacheStore::RunningQueueDepth to 524288. [30420,30420][global_config.h:227,Show]
+[2026-12-18 03:14:06.607445][UC][I] Set CacheStore::TimeoutMs to 30000. [30420,30420][global_config.h:228,Show]
+[2026-12-18 03:14:06.607446][UC][I] Set CacheStore::DataSetupTimeoutMs to 600000. [30420,30420][global_config.h:229,Show]
+[2026-12-18 03:14:06.607447][UC][I] Set CacheStore::StreamNumber to 4 (configured=4). [30420,30420][global_config.h:230,Show]
+[2026-12-18 03:14:06.607448][UC][I] Set CacheStore::CacheSdmaDirect to false. [30420,30420][global_config.h:232,Show]
+[2026-12-18 03:14:06.607448][UC][I] Set CacheStore::CacheIOAggregation to false. [30420,30420][global_config.h:233,Show]
+[2026-12-18 03:14:06.607448][UC][I] Set CacheStore::UseGdr to false. [30420,30420][global_config.h:234,Show]
+[2026-12-18 03:14:06.607449][UC][I] Set CacheStore::LocalRankSize to 1. [30420,30420][global_config.h:235,Show]
+[2026-12-18 03:14:06.607451][UC][I] Set CacheStore::NumaBindingEnabled to true. [30420,30420][global_config.h:236,Show]
+[2026-12-18 03:14:06.607773][UC][I] Started store health breaker(pipeline/1:CacheStore). [30420,30420][health_breaker_store.cc:60,Start]
+[2026-12-18 03:14:06.608696][UC][I] Cache capacity: configured=16GB, local_dp_size=1, stores_per_dp=2, per_store=8GB, per_replica=True. [30420,30420][cache_config.py:60,configure_cache_capacity]
+[2026-12-18 03:14:06.608783][UC][I] create FAWA WA UcmPipelineStore with config: {'store_pipeline': 'Cache|Posix', 'storage_backends': ['/share/z00994263/ucm-store/fawa_wa'], 'posix_capacity_gb': 25600, 'io_direct': True, 'cache_buffer_capacity_gb': 8, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True, 'tensor_layout': 'hma', 'unique_id': '3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_wa', 'posix_gc_enable': False, 'local_rank_size': 1, 'cache_load_exclusive_buffer_number': 512, 'block_size': 5021696} [30420,30420][hma_connector.py:1871,_create_store]
+[2026-12-18 03:14:06.608845][UC][I] Creating connector with name: UcmPipelineStore [30420,30420][factory_v1.py:61,create_connector]
+[2026-12-18 03:14:06.609726][UC][I] Initializing storage backend '/share/z00994263/ucm-store/fawa_wa/': creating shard directories. [30420,30420][backend_manager.cc:195,Setup]
+[2026-12-18 03:14:07.545484][UC][I] PosixStore-0cd396d7370544e8efb58578acd1025c85e9e935(Release). [30420,30420][posix_store.cc:308,ShowConfig]
+[2026-12-18 03:14:07.545494][UC][I] Set PosixStore::StorageBackends to ["/share/z00994263/ucm-store/fawa_wa"]. [30420,30420][posix_store.cc:309,ShowConfig]
+[2026-12-18 03:14:07.545496][UC][I] Set PosixStore::BackendHealth to interval=10000ms, timeout=3000ms, window=8, threshold=2. [30420,30420][posix_store.cc:310,ShowConfig]
+[2026-12-18 03:14:07.545500][UC][I] Set PosixStore::DeviceId to -1. [30420,30420][posix_store.cc:314,ShowConfig]
+[2026-12-18 03:14:07.545501][UC][I] Set PosixStore::TensorSize to 0. [30420,30420][posix_store.cc:315,ShowConfig]
+[2026-12-18 03:14:07.545502][UC][I] Set PosixStore::ShardSize to 0. [30420,30420][posix_store.cc:316,ShowConfig]
+[2026-12-18 03:14:07.545503][UC][I] Set PosixStore::BlockSize to 5021696. [30420,30420][posix_store.cc:317,ShowConfig]
+[2026-12-18 03:14:07.545504][UC][I] Set PosixStore::IoEngine to aio. [30420,30420][posix_store.cc:318,ShowConfig]
+[2026-12-18 03:14:07.545505][UC][I] Set PosixStore::IoDirect to true. [30420,30420][posix_store.cc:319,ShowConfig]
+[2026-12-18 03:14:07.545506][UC][I] Set PosixStore::CpuAffinityCores to []. [30420,30420][posix_store.cc:320,ShowConfig]
+[2026-12-18 03:14:07.545507][UC][I] Set PosixStore::DataTransConcurrency to 128. [30420,30420][posix_store.cc:321,ShowConfig]
+[2026-12-18 03:14:07.545508][UC][I] Set PosixStore::LookupConcurrency to 16. [30420,30420][posix_store.cc:322,ShowConfig]
+[2026-12-18 03:14:07.545509][UC][I] Set PosixStore::OpenConcurrency to 32. [30420,30420][posix_store.cc:323,ShowConfig]
+[2026-12-18 03:14:07.545511][UC][I] Set PosixStore::CommitConcurrency to 4. [30420,30420][posix_store.cc:324,ShowConfig]
+[2026-12-18 03:14:07.545512][UC][I] Set PosixStore::TimeoutMs to 30000. [30420,30420][posix_store.cc:325,ShowConfig]
+[2026-12-18 03:14:07.545512][UC][I] Set PosixStore::DataDirShardBytes to 3. [30420,30420][posix_store.cc:326,ShowConfig]
+[2026-12-18 03:14:07.545513][UC][I] Set PosixStore::HotnessTrackerEnable to true. [30420,30420][posix_store.cc:327,ShowConfig]
+[2026-12-18 03:14:07.545515][UC][I] Set PosixStore::BackendIoTimeout to 30000ms across 1 backends. [30420,30420][posix_store.cc:58,Setup]
+[2026-12-18 03:14:07.546167][UC][I] CacheStore-0cd396d7370544e8efb58578acd1025c85e9e935(Release). [30420,30420][global_config.h:209,Show]
+[2026-12-18 03:14:07.546173][UC][I] Set CacheStore::StoreBackend to PosixStore. [30420,30420][global_config.h:210,Show]
+[2026-12-18 03:14:07.546174][UC][I] Set CacheStore::UniqueId to 3c67388f-a285-4219-b9d0-6cc3d9262160-24c497a662fc4d2784019263330fbe59_dp1_fawa_wa. [30420,30420][global_config.h:212,Show]
+[2026-12-18 03:14:07.546176][UC][I] Set CacheStore::DeviceId to -1. [30420,30420][global_config.h:213,Show]
+[2026-12-18 03:14:07.546178][UC][I] Set CacheStore::TensorSizes to []. [30420,30420][global_config.h:216,Show]
+[2026-12-18 03:14:07.546180][UC][I] Set CacheStore::ShardSize to 0. [30420,30420][global_config.h:222,Show]
+[2026-12-18 03:14:07.546181][UC][I] Set CacheStore::BlockSize to 5021696. [30420,30420][global_config.h:223,Show]
+[2026-12-18 03:14:07.546182][UC][I] Set CacheStore::BufferCapacity to 8GB. [30420,30420][global_config.h:224,Show]
+[2026-12-18 03:14:07.546183][UC][I] Set CacheStore::LoadExclusiveBufferNumber to 512. [30420,30420][global_config.h:225,Show]
+[2026-12-18 03:14:07.546184][UC][I] Set CacheStore::WaitingQueueDepth to 8192. [30420,30420][global_config.h:226,Show]
+[2026-12-18 03:14:07.546184][UC][I] Set CacheStore::RunningQueueDepth to 524288. [30420,30420][global_config.h:227,Show]
+[2026-12-18 03:14:07.546185][UC][I] Set CacheStore::TimeoutMs to 30000. [30420,30420][global_config.h:228,Show]
+[2026-12-18 03:14:07.546187][UC][I] Set CacheStore::DataSetupTimeoutMs to 600000. [30420,30420][global_config.h:229,Show]
+[2026-12-18 03:14:07.546188][UC][I] Set CacheStore::StreamNumber to 4 (configured=4). [30420,30420][global_config.h:230,Show]
+[2026-12-18 03:14:07.546188][UC][I] Set CacheStore::CacheSdmaDirect to false. [30420,30420][global_config.h:232,Show]
+[2026-12-18 03:14:07.546190][UC][I] Set CacheStore::CacheIOAggregation to false. [30420,30420][global_config.h:233,Show]
+[2026-12-18 03:14:07.546191][UC][I] Set CacheStore::UseGdr to false. [30420,30420][global_config.h:234,Show]
+[2026-12-18 03:14:07.546192][UC][I] Set CacheStore::LocalRankSize to 1. [30420,30420][global_config.h:235,Show]
+[2026-12-18 03:14:07.546192][UC][I] Set CacheStore::NumaBindingEnabled to true. [30420,30420][global_config.h:236,Show]
+[2026-12-18 03:14:07.546491][UC][I] Started store health breaker(pipeline/1:CacheStore). [30420,30420][health_breaker_store.cc:60,Start]
+[2026-12-18 03:14:07.546979][UC][I] FAWA KV group config: fa_groups=[0], window_groups=[2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12], hash_block_size=128, transient_group_ids=[1], is_v41_layout=True, is_ascend_v41_layout=True, ascend_base_block_size=128, is_ascend_layout=True, group_metas=({'group_id': 0, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 1, 'token_block_size': 32, 'tail_blocks': 0, 'tail_tokens': 0}, {'group_id': 2, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 3, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 4, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 5, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 6, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 7, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 8, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 9, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 10, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 11, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}, {'group_id': 12, 'token_block_size': 128, 'tail_blocks': 1, 'tail_tokens': 128}) [30420,30420][hma_connector.py:1072,__init__]
+[2026-12-18 03:14:07.547034][UC][I] Init UCM FAWA connector. [30420,30420][hma_connector.py:1083,__init__]
+[2026-12-18 03:14:07.747781][UC][I] UCMConnector ignores PP-disaggregated handshake metadata: [] [30420,30420][ucm_connector.py:5315,set_xfer_handshake_metadata_pp_aware]
+(EngineCore_DP1 pid=30420) INFO 12-18 03:14:16 [vllm.py:1429] Resolved Engram configuration: EngramConfig(cpu_offload=True, disk_offload=False, embedding_across_dp=False, dp_shared_memory=True, use_thp=False)
+(EngineCore_DP1 pid=30420) INFO 12-18 03:14:16 [kernel.py:517] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['native'])
+(EngineCore_DP1 pid=30420) WARNING 12-18 03:14:16 [vllm.py:2282] max_num_scheduled_tokens is set to 512 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.
+[2026-12-18 03:14:16.360327][UC][I] Loaded UCM config from /share/z00994263/ucm-profiler/examples/deploy/a5/ucm/ucm_config_d.yaml [29697,29697][utils.py:55,load_ucm_config_from_yaml]
+[2026-12-18 03:14:16.360390][UC][I] Using UCM with config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [29697,29697][utils.py:107,get_config]
+[2026-12-18 03:14:16.361549][UC][I] Using kv_connector_extra_config from terminal input [30420,30420][utils.py:96,_load_config]
+[2026-12-18 03:14:16.361620][UC][I] Using UCM with config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [30420,30420][utils.py:107,get_config]
+[2026-12-18 03:14:16.486508][UC][I] UCM V2 preemption order patch applied: handle_preemptions runs before GPUModelRunner.execute_model updates KV blocks [30420,30420][v2_preemption_order_patch.py:51,patch_v2_preemption_order]
+[2026-12-18 03:14:16.517134][UC][I] Loaded UCM config from /share/z00994263/ucm-profiler/examples/deploy/a5/ucm/ucm_config_d.yaml [29697,29697][utils.py:55,load_ucm_config_from_yaml]
+[2026-12-18 03:14:16.517193][UC][I] Using UCM with config: {'ucm_connectors': [{'ucm_connector_name': 'UcmPipelineStore', 'ucm_connector_config': {'store_pipeline': 'Cache|Posix', 'storage_backends': '/share/z00994263/ucm-store', 'posix_capacity_gb': 51200, 'io_direct': True, 'cache_buffer_capacity_gb': 16, 'posix_io_engine': 'aio', 'use_gdr': False, 'share_buffer_enable': True}}], 'metrics_config_path': '/share/z00994263/unified-cache-management/examples/metrics/metrics_configs.yaml', 'enable_event_sync': True, 'use_request_async_load': True, 'pd_wait_timeout_s': 600} [29697,29697][utils.py:107,get_config]
+[2026-12-18 03:14:16.680334][UC][I] UCM metrics vllm_connector path enabled: total=399, counters=193, gauges=42, histograms=164, labels=['model_name', 'engine', 'worker_rank'] [29697,29697][metrics.py:301,__init__]
+(EngineCore_DP1 pid=30420) WARNING 12-18 03:14:17 [patch_triton.py:69] NPU Triton causal_conv1d_update is unavailable (cannot import name 'causal_conv1d_update_npu' from 'vllm_ascend.ops.triton.mamba.causal_conv1d' (/vllm-workspace/vllm-ascend/vllm_ascend/ops/triton/mamba/causal_conv1d.py)); falling back to the PyTorch implementation, which syncs per request and therefore stalls ACL graph capture at decode-FULL.
+[2026-12-18 03:14:17.915302][UC][W] Skip mamba copy order patch: do_mamba_copy_block not found [30420,30420][mamba_copy_order_patch.py:40,patch_mamba_copy_order]
+(EngineCore_DP1 pid=30420) INFO 12-18 03:14:18 [platform.py:2035] Set PYTORCH_NPU_ALLOC_CONF=expandable_segments:True
+(EngineCore_DP1 pid=30420) INFO 12-18 03:14:18 [vllm.py:2965] EC/KV consumer: pre-computed-embedding inputs may omit the embedding tensor.
+(EngineCore_DP1 pid=30420) INFO 12-18 03:14:18 [compilation.py:393] Enabled custom fusions: norm_quant, act_quant
+(APIServer pid=29697) INFO 12-18 03:14:18 [entry.py:135] Supported tasks: ['generate']
+(APIServer pid=29697) WARNING 12-18 03:14:18 [__init__.py:44] SECURITY WARNING: Development endpoints are enabled! This should NOT be used in production!
+(APIServer pid=29697) INFO 12-18 03:14:18 [factories.py:105] Scale-out endpoints are disabled. Restart vllm serve with --enable-scale-out to enable them.
+(APIServer pid=29697) INFO 12-18 03:14:19 [entry.py:139] Starting vLLM server on http://0.0.0.0:7101
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:188] Available routes are:
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /openapi.json, Methods: GET, HEAD
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /docs, Methods: GET, HEAD
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /docs/oauth2-redirect, Methods: GET, HEAD
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /redoc, Methods: GET, HEAD
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /load, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /version, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /kv_event_sources, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /health, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /metrics, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /tokenize, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /detokenize, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /set_metrics_level, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/models, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/systemone, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/decisions, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /ping, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /ping, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /invocations, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /reset_prefix_cache, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /reset_mm_cache, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /reset_encoder_cache, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /collective_rpc, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /server_info, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /sleep, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /release_kv_cache_memory, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /wake_up, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /is_sleeping, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /pause, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /resume, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /abort_requests, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /is_paused, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /init_weight_transfer_engine, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /shutdown_weight_transfer_engine, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /start_weight_update, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /start_draft_weight_update, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /update_weights, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /finish_weight_update, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /update_weight_version, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /weight_info, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /weight_checker, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /get_world_size, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/chat/completions, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/chat/completions/batch, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/responses, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/responses/{response_id}, Methods: GET
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/responses/{response_id}/cancel, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/completions, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/messages, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/messages/count_tokens, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /generative_scoring, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /scale_elastic_ep, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /is_scaling_elastic_ep, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/chat/completions/render, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/messages/render, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/completions/render, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/responses/render, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/chat/completions/derender, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /v1/completions/derender, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /inference/v1/generate, Methods: POST
+(APIServer pid=29697) INFO 12-18 03:14:19 [launcher.py:197] Route: /inference/v1/abort_requests, Methods: POST
+INFO:     Started server process [29697]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     7.248.102.81:34038 - "GET /health HTTP/1.1" 200 OK
+(Worker_DP1_EP1 pid=31097) INFO 12-18 03:14:44 [aclgraph_utils.py:194] ACL graph replay is active for the V2 target model (logged once).
+INFO:     7.248.102.81:53932 - "GET /health HTTP/1.1" 200 OK
+INFO:     7.248.102.81:50582 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:50592 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:59756 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:59756 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54334 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56304 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56626 - "GET /health HTTP/1.1" 200 OK
+INFO:     7.248.102.81:56302 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:40492 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54772 - "GET /health HTTP/1.1" 200 OK
