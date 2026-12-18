@@ -1,0 +1,8 @@
+pre: null
+process: aiperf profile --model dsv41 --tokenizer /share/models/DeepSeek-V4.1-Flash-1017
+  --url http://7.248.102.81:2999 --endpoint-type '<redacted>' --num-dataset-entries
+  1 --prefix-prompt-pool-size 1 --prefix-prompt-length '<redacted>' --synthetic-input-tokens-mean
+  '<redacted>' --output-tokens-mean '<redacted>' --concurrency 1 --request-count 1
+  --streaming --export-level records --ui '<redacted>' --random-seed 20270100 --request-timeout-seconds
+  '<redacted>'
+post: null

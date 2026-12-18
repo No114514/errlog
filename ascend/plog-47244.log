@@ -1,0 +1,8 @@
+[INFO] RUNTIME(47244,):2026-12-18-08:22:33.718.543 [task_fail_callback_data_manager.cc:92] 47252 TaskFailCallBackManager: Constructor.
+[INFO] RUNTIME(47244,):2026-12-18-08:22:33.718.616 [xpu_task_fail_callback_data_manager.cc:59] 47252 XpuTaskFailCallBackManager: XpuTaskFailCallBackManager Constructor.
+[INFO] TDT(47244,):2026-12-18-08:22:33.741.703 [package_worker_factory.cpp:38][RegisterPackageWorkerCreator][tid:47252] Register[2] package worker was created successfully
+[INFO] TDT(47244,):2026-12-18-08:22:33.741.710 [package_worker_factory.cpp:38][RegisterPackageWorkerCreator][tid:47252] Register[3] package worker was created successfully
+[INFO] HCCL(47244,):2026-12-18-08:22:33.821.660 [adapter_rts.cc:3117] [47252][adapter_rts.cc][CallBackInitRts] g_deviceType [9] g_deviceLogicId [-1] g_devicePhyId [-1]
+[INFO] HCCL(47244,):2026-12-18-08:22:33.874.823 [op_base.cc:4783] [47252][HcclCommRegCommStateCallback]Register commStateCallBack success, regName[aicpu_task_cache_callback], args[0xffff5978e7d0].
+[INFO] PROFILING(47244,):2026-12-18-08:22:35.212.364 [prof_cann_plugin.cpp:268] (tid:47252) RegisterProfileCallback, callback type is 12
+[INFO] PROFILING(47244,):2026-12-18-08:22:35.212.373 [prof_cann_plugin.cpp:268] (tid:47252) RegisterProfileCallback, callback type is 11

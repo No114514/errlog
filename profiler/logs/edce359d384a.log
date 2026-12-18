@@ -1,0 +1,54 @@
+[2026-12-18 08:22:23.334159][UC][I] Acquired GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock) as hb.szxlgf5a5-50.30944.482cffc1.b34d710a. [30944,38974][gc_lease.cc:264,Claim]
+[2026-12-18 08:22:23.342505][UC][I] GC sampling: avgFiles/shard=0, threshold=935, trigger=false [30944,38974][shard_gc.cc:147,RunGcCycle]
+[2026-12-18 08:22:23.344253][UC][I] Released GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock). [30944,38974][gc_lease.cc:368,Release]
+[2026-12-18 08:22:24.617695][UC][I] Acquired GC lock(/share/z00994263/ucm-store/fawa_fa/.ucm_gc.lock) as hb.szxlgf5a5-50.30944.16c071af.74357913. [30944,38872][gc_lease.cc:264,Claim]
+[2026-12-18 08:22:24.627140][UC][I] GC sampling: avgFiles/shard=0, threshold=10149, trigger=false [30944,38872][shard_gc.cc:147,RunGcCycle]
+[2026-12-18 08:22:24.628957][UC][I] Released GC lock(/share/z00994263/ucm-store/fawa_fa/.ucm_gc.lock). [30944,38872][gc_lease.cc:368,Release]
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:60724 - "POST /v1/chat/completions HTTP/1.1" 200 OK
+[2026-12-18 08:22:37.673370][UC][I] FAWA request_id: chatcmpl-b3b6e034-00f4-44c8-ae16-01da47716efd-a832b9d5, total tokens: 131102, hit hbm tokens: 0, hit external tokens: 8192, load blocks: 64, dump blocks: 960,  [30944,30944][pd_parallel_load.py:79,match]
+[2026-12-18 08:22:37.674468][UC][I] ucm_pd_reserve request_id=chatcmpl-b3b6e034-00f4-44c8-ae16-01da47716efd-a832b9d5 local=0 hit=64 target=1024 [30944,30944][pd_parallel_load.py:113,allocate]
+[2026-12-18 08:22:37.692495][UC][I] ucm_pd_load request_id=chatcmpl-b3b6e034-00f4-44c8-ae16-01da47716efd-a832b9d5 stage=prefix rank=0 start_ns=1797582157676737834 store_done_ns=1797582157681905806 end_ns=1797582157692310581 bytes=29622272 [31089,31089][hma_connector.py:2889,_record_pd_stage]
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+[2026-12-18 08:22:53.349622][UC][I] Acquired GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock) as hb.szxlgf5a5-50.30944.482cffc1.2a2af827. [30944,38974][gc_lease.cc:264,Claim]
+[2026-12-18 08:22:53.358966][UC][I] GC sampling: avgFiles/shard=0, threshold=935, trigger=false [30944,38974][shard_gc.cc:147,RunGcCycle]
+[2026-12-18 08:22:53.361085][UC][I] Released GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock). [30944,38974][gc_lease.cc:368,Release]
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+[2026-12-18 08:23:23.367287][UC][I] Acquired GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock) as hb.szxlgf5a5-50.30944.482cffc1.222b7f02. [30944,38974][gc_lease.cc:264,Claim]
+[2026-12-18 08:23:23.375494][UC][I] GC sampling: avgFiles/shard=0, threshold=935, trigger=false [30944,38974][shard_gc.cc:147,RunGcCycle]
+[2026-12-18 08:23:23.377459][UC][I] Released GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock). [30944,38974][gc_lease.cc:368,Release]
+[2026-12-18 08:23:24.650682][UC][I] Acquired GC lock(/share/z00994263/ucm-store/fawa_fa/.ucm_gc.lock) as hb.szxlgf5a5-50.30944.16c071af.822feae1. [30944,38872][gc_lease.cc:264,Claim]
+[2026-12-18 08:23:24.663791][UC][I] GC sampling: avgFiles/shard=0, threshold=10149, trigger=false [30944,38872][shard_gc.cc:147,RunGcCycle]
+[2026-12-18 08:23:24.665600][UC][I] Released GC lock(/share/z00994263/ucm-store/fawa_fa/.ucm_gc.lock). [30944,38872][gc_lease.cc:368,Release]
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+[2026-12-18 08:23:53.382306][UC][I] Acquired GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock) as hb.szxlgf5a5-50.30944.482cffc1.8a8ce041. [30944,38974][gc_lease.cc:264,Claim]
+[2026-12-18 08:23:53.391643][UC][I] GC sampling: avgFiles/shard=0, threshold=935, trigger=false [30944,38974][shard_gc.cc:147,RunGcCycle]
+[2026-12-18 08:23:53.393363][UC][I] Released GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock). [30944,38974][gc_lease.cc:368,Release]
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+[2026-12-18 08:24:23.398501][UC][I] Acquired GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock) as hb.szxlgf5a5-50.30944.482cffc1.0555bc1e. [30944,38974][gc_lease.cc:264,Claim]
+[2026-12-18 08:24:23.408504][UC][I] GC sampling: avgFiles/shard=0, threshold=935, trigger=false [30944,38974][shard_gc.cc:147,RunGcCycle]
+[2026-12-18 08:24:23.415579][UC][I] Released GC lock(/share/z00994263/ucm-store/fawa_wa/.ucm_gc.lock). [30944,38974][gc_lease.cc:368,Release]
+[2026-12-18 08:24:24.685974][UC][I] Acquired GC lock(/share/z00994263/ucm-store/fawa_fa/.ucm_gc.lock) as hb.szxlgf5a5-50.30944.16c071af.1a53e9d9. [30944,38872][gc_lease.cc:264,Claim]
+[2026-12-18 08:24:24.708008][UC][I] GC sampling: avgFiles/shard=0, threshold=10149, trigger=false [30944,38872][shard_gc.cc:147,RunGcCycle]
+[2026-12-18 08:24:24.709894][UC][I] Released GC lock(/share/z00994263/ucm-store/fawa_fa/.ucm_gc.lock). [30944,38872][gc_lease.cc:368,Release]
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:34620 - "GET /metrics HTTP/1.1" 200 OK

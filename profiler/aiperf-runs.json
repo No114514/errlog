@@ -1,0 +1,10 @@
+{
+  "expected_exports": true,
+  "expected_records": true,
+  "runs": [
+    {
+      "records": "raw/aiperf/profile_export.jsonl"
+    }
+  ],
+  "windows_ns": {}
+}

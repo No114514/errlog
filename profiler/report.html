@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-shards="_data/shards">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Run report · UCM Profiler</title>
+    <link rel="stylesheet" href="_data/assets/run.css" />
+    <script defer src="_data/assets/plotly.min.js"></script>
+    <script defer src="_data/assets/pe.js"></script>
+    <script defer src="_data/assets/run.js"></script>
+    <script defer src="_data/assets/layers.js"></script>
+    <script defer src="_data/shards/run.js"></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <span class="mark" aria-hidden="true">▥</span> UCM Profiler
+      </div>
+      <nav aria-label="Report sections"></nav>
+      <div class="outputs">
+        <a href="report.xlsx">Excel workbook ↗</a
+        ><a href="tables/">中文 CSV ↗</a
+        >
+      </div>
+    </aside>
+    <main>
+      <header>
+        <div class="context">
+          Performance analysis <span>/</span> Run report
+        </div>
+        <div id="status"></div>
+      </header>
+      <section id="overview">
+        <h1 id="title">Overview</h1>
+        <p id="meta"></p>
+        <div id="kpis" class="kpis"></div>
+        <div id="overview-data"></div>
+      </section>
+      <section id="requests" hidden>
+        <h1>Requests</h1>
+        <div id="request-list"></div>
+        <div id="request-detail"></div>
+      </section>
+      <section id="transfer" hidden>
+        <h1>P/D &amp; Roofline</h1>
+        <div id="transfer-data"></div>
+      </section>
+      <section id="network" hidden>
+        <h1>Network IO</h1>
+        <div id="network-data"></div>
+      </section>
+      <section id="logical" hidden>
+        <h1>Logical IO</h1>
+        <div id="logical-data"></div>
+      </section>
+      <section id="rdma" hidden>
+        <h1>RDMA</h1>
+        <div id="rdma-data"></div>
+      </section>
+      <section id="system" hidden>
+        <h1>CPU / Storage</h1>
+        <div id="system-data"></div>
+      </section>
+      <section id="layers" hidden>
+        <h1>Layerwise</h1>
+        <div id="layer-data"></div>
+      </section>
+      <section id="findings" hidden>
+        <h1>Findings</h1>
+        <div id="finding-data"></div>
+      </section>
+      <section id="artifacts" hidden>
+        <h1>Artifacts</h1>
+        <div id="artifact-data"></div>
+      </section>
+      <noscript
+        >Enable JavaScript for this offline report, or open the Excel
+        workbook.</noscript
+      >
+    </main>
+  </body>
+</html>

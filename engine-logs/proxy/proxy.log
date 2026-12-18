@@ -1,0 +1,13 @@
+2026-12-18 02:50:02,258 INFO [ucm_pd_disaggregation_example] Initialized 2 prefill clients and 8 decode clients in worker 13101.
+2026-12-18 02:59:45,337 INFO [ucm_pd_disaggregation_example] Initialized 2 prefill clients and 8 decode clients in worker 27099.
+2026-12-18 03:00:49,777 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=d7468992-d79f-488c-bd19-4da86b2917f7 kv_status=observed prefill_http_ms=55508.748
+2026-12-18 03:00:50,133 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=3adeb377-5ada-48fa-a0ef-8fca5c3dc720 kv_status=observed prefill_http_ms=24928.067
+2026-12-18 03:01:05,592 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=3903c790-76d0-467c-9f92-884b1345c6a1 kv_status=observed prefill_http_ms=241.538
+2026-12-18 03:14:44,980 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=d86b87c3-8d62-4e16-9eb0-7c5ddd32cbea kv_status=observed prefill_http_ms=244.584
+2026-12-18 03:43:23,340 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=77006a13-09f1-4273-9b2e-755dae300896 kv_status=observed prefill_http_ms=236.927
+2026-12-18 03:46:35,449 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=a6bf9515-ab5b-425b-aac4-1147c3f92b49 kv_status=observed prefill_http_ms=239.677
+2026-12-18 04:30:50,442 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=3989617c-ae9a-49c7-a471-b17bd586c14f kv_status=observed prefill_http_ms=225.316
+2026-12-18 04:31:12,955 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=c87148cc-fb10-4e08-960e-191df9c57d78 kv_status=observed prefill_http_ms=231.232
+2026-12-18 06:23:35,850 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=db988339-24ed-4c11-ac8a-2def19371f67 kv_status=observed prefill_http_ms=236.323
+2026-12-18 08:20:07,120 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=67280625-c413-4219-84ff-ef6ef6b03648 kv_status=observed prefill_http_ms=4353.963
+2026-12-18 08:20:17,146 INFO [ucm_pd_disaggregation_example] pd_request_timing request_id=878dbaa4-fe8d-4d35-b48c-da867dd26156 kv_status=observed prefill_http_ms=237.501

@@ -1,0 +1,63 @@
+experiment_id: dsv41-1p1d-ucm-hit-sweep-a5-01
+conditions:
+  backend: ucm
+  cache: cold
+connector: UCMConnector
+transport: nfs-posix
+tags:
+- dsv41
+- 1p1d
+- pcp4
+- a5
+- input-128k
+shared_root: /share/z00994263
+output_dir: profiler-runs
+ucm_yaml: ucm-profiler/examples/deploy/a5/ucm/ucm_config_p.yaml
+proxy:
+  url: http://7.248.102.81:2999
+  log: logs/ucm/proxy/proxy.log
+  clock: local_monotonic
+prefill:
+- engine_url: http://7.248.102.81:7100
+  host: node-p
+  log: logs/ucm/P/prefill.7100.log
+- engine_url: http://7.248.102.81:7101
+  host: node-p
+  log: logs/ucm/P/prefill.7101.log
+decode:
+- engine_url: http://7.248.102.82:7100
+  host: node-d
+  log: logs/ucm/D/decode.7100.log
+- engine_url: http://7.248.102.82:7101
+  host: node-d
+  log: logs/ucm/D/decode.7101.log
+- engine_url: http://7.248.102.82:7102
+  host: node-d
+  log: logs/ucm/D/decode.7102.log
+- engine_url: http://7.248.102.82:7103
+  host: node-d
+  log: logs/ucm/D/decode.7103.log
+- engine_url: http://7.248.102.82:7104
+  host: node-d
+  log: logs/ucm/D/decode.7104.log
+- engine_url: http://7.248.102.82:7105
+  host: node-d
+  log: logs/ucm/D/decode.7105.log
+- engine_url: http://7.248.102.82:7106
+  host: node-d
+  log: logs/ucm/D/decode.7106.log
+- engine_url: http://7.248.102.82:7107
+  host: node-d
+  log: logs/ucm/D/decode.7107.log
+metrics_interval_s: 5
+wall_timeout_s: 3600
+startup_timeout_s: 600
+stop_timeout_s: 7200
+export_timeout_s: 5400
+drain:
+  timeout_s: 180
+  http_timeout_s: 5
+  role_gauges:
+    decode: vllm:num_requests_kv_fetch_by_stage
+workloads:
+- aiperf-workload.yaml

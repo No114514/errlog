@@ -1,0 +1,815 @@
+{
+  "format": "ucm-profiler-run-v2",
+  "experiment_id": "dsv41-1p1d-ucm-hit-sweep-a5-01",
+  "manual": false,
+  "config": {
+    "conditions": {
+      "backend": "ucm",
+      "cache": "cold"
+    },
+    "connector": "UCMConnector",
+    "transport": "nfs-posix",
+    "tags": [
+      "dsv41",
+      "1p1d",
+      "pcp4",
+      "a5",
+      "input-128k"
+    ],
+    "shared_root": "/share/z00994263",
+    "ucm_yaml": "/share/z00994263/ucm-profiler/examples/deploy/a5/ucm/ucm_config_p.yaml",
+    "metrics_interval_s": 5,
+    "wall_timeout_s": 3600,
+    "startup_timeout_s": 600,
+    "stop_timeout_s": 7200,
+    "export_timeout_s": 5400,
+    "drain": {
+      "http_timeout_s": 5,
+      "timeout_s": 180,
+      "gauges": [
+        {
+          "url": "http://7.248.102.82:7100/metrics",
+          "name": "vllm:num_requests_kv_fetch_by_stage"
+        },
+        {
+          "url": "http://7.248.102.82:7101/metrics",
+          "name": "vllm:num_requests_kv_fetch_by_stage"
+        },
+        {
+          "url": "http://7.248.102.82:7102/metrics",
+          "name": "vllm:num_requests_kv_fetch_by_stage"
+        },
+        {
+          "url": "http://7.248.102.82:7103/metrics",
+          "name": "vllm:num_requests_kv_fetch_by_stage"
+        },
+        {
+          "url": "http://7.248.102.82:7104/metrics",
+          "name": "vllm:num_requests_kv_fetch_by_stage"
+        },
+        {
+          "url": "http://7.248.102.82:7105/metrics",
+          "name": "vllm:num_requests_kv_fetch_by_stage"
+        },
+        {
+          "url": "http://7.248.102.82:7106/metrics",
+          "name": "vllm:num_requests_kv_fetch_by_stage"
+        },
+        {
+          "url": "http://7.248.102.82:7107/metrics",
+          "name": "vllm:num_requests_kv_fetch_by_stage"
+        }
+      ]
+    },
+    "proxy_log": "/share/z00994263/logs/ucm/proxy/proxy.log",
+    "proxy_log_clock": "local_monotonic",
+    "proxy": {
+      "url": "http://7.248.102.81:2999"
+    },
+    "backend": "ucm",
+    "instances": {
+      "f948974f2acb": {
+        "role": "prefill",
+        "url": "http://7.248.102.81:7100",
+        "host": "node-p",
+        "log": "/share/z00994263/logs/ucm/P/prefill.7100.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "a7c83ccb4274": {
+        "role": "prefill",
+        "url": "http://7.248.102.81:7101",
+        "host": "node-p",
+        "log": "/share/z00994263/logs/ucm/P/prefill.7101.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "edce359d384a": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7100",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7100.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "ed94e660fbce": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7101",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7101.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "e60ecb19fc5f": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7102",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7102.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "2901d98aa55e": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7103",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7103.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "fb1c4c7383f7": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7104",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7104.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "710c2df34b33": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7105",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7105.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "4742d3551d32": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7106",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7106.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "0cf791488f85": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7107",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7107.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      }
+    },
+    "workload_file": "hit-000.yaml",
+    "mode": null,
+    "model": "dsv41",
+    "tokenizer": "/share/models/DeepSeek-V4.1-Flash-1017",
+    "url": "http://7.248.102.81:2999",
+    "proxy_urls": [
+      "http://7.248.102.81:2999"
+    ],
+    "workload": {
+      "wall_timeout_s": 3600
+    },
+    "ucm_yaml_archived": "raw/config/ucm_config.yaml",
+    "ucm_store": {
+      "store_pipeline": "Cache|Posix",
+      "storage_backends": "/share/z00994263/ucm-store",
+      "posix_capacity_gb": 51200,
+      "io_direct": true,
+      "cache_buffer_capacity_gb": 64,
+      "posix_io_engine": "aio",
+      "use_gdr": false,
+      "share_buffer_enable": true
+    }
+  },
+  "conditions": {
+    "trials": 1,
+    "variations": [
+      {
+        "parameters": {},
+        "benchmark": {
+          "workload_shape": {
+            "--endpoint-type": [
+              "chat"
+            ],
+            "--num-dataset-entries": [
+              "1"
+            ],
+            "--prefix-prompt-pool-size": [
+              "1"
+            ],
+            "--prefix-prompt-length": [
+              "98304"
+            ],
+            "--synthetic-input-tokens-mean": [
+              "32768"
+            ],
+            "--output-tokens-mean": [
+              "256"
+            ],
+            "--concurrency": [
+              "1"
+            ],
+            "--request-count": [
+              "1"
+            ],
+            "--streaming": [
+              null
+            ]
+          }
+        }
+      }
+    ],
+    "variation_count": 1,
+    "random_seed": 20270100,
+    "seed": 20270100,
+    "concurrency": 1,
+    "requests": 1,
+    "tokenizer_files": {
+      "config.json": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+      "tokenizer.json": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+      "tokenizer_config.json": "6ac8c8dc065ed118161d02dd532749ae3f52c243deac27872134fae2f50d8547"
+    },
+    "deployment": {
+      "backend": "ucm",
+      "cache": "cold"
+    }
+  },
+  "mode": null,
+  "model": "dsv41",
+  "started_ns": 1797582145805514536,
+  "errors": [
+    "RuntimeError: AIPerf process: command exited 1: /share/z00994263/profiler-runs/dsv41-1p1d-ucm-hit-sweep-a5-01/raw/config/commands/measure/process.log"
+  ],
+  "aiperf_stages": {
+    "process": {
+      "state": "failed",
+      "started_ns": 1797582147270066798,
+      "error": "command exited 1: /share/z00994263/profiler-runs/dsv41-1p1d-ucm-hit-sweep-a5-01/raw/config/commands/measure/process.log",
+      "finished_ns": 1797582278565143236
+    }
+  },
+  "state": "failed",
+  "versions": {
+    "python": "3.12.13",
+    "kernel": "6.6.0-159.4.3.154.oe2403sp4.aarch64",
+    "arch": "aarch64",
+    "ucm-profiler": "0.19.0",
+    "uc-manager": "0.11.0",
+    "vllm": "0.34.0+empty",
+    "vllm-ascend": "0.34.0rc1",
+    "torch": "2.10.0+cpu",
+    "torch-npu": "2.10.0.post7",
+    "mooncake-transfer-engine": "0.3.14.post1",
+    "aiperf": "0.13.0"
+  },
+  "profiler_source_sha256": {
+    "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "__main__.py": "b754c1f9d3343519e92a45944ef438e49c7f826c5cb326bc00ac82058375bdea",
+    "analysis/__init__.py": "e388b1b706d5b6a450a628c672dae91d791eaefd606ee3c6868b560677e33cb4",
+    "analysis/bandwidth.py": "c04fc9e2aef34731040df3e983d49fba2b0e4d39eedd053e0da0521d93c2fc04",
+    "analysis/findings.py": "278a78c34079260ff483b0b19c464b65d7a9244a9add7fdf597e701bf6d258b9",
+    "analysis/frame_analysis.py": "0257d86f0a12be78a860caaf216339dfe36f114d3dde2ab0a558b625ba3b9671",
+    "analysis/insight_timeline.py": "9f81bf27a9f65ad4ab2900e6bfa8a1b79f5195c3c3cc33f8be53a201717ff35f",
+    "analysis/io_mode.py": "6c87a61d8ce4bd655d32fc75ac2e48d33cb6383fb68e255628af1cc92da8287c",
+    "analysis/logical_io.py": "ef26dbe7b24e33ff3ba6f738b74d1e64b47652c765303ff2c2320b9c1a2b869f",
+    "analysis/native_merge.py": "f0c8ced0488783a8a3ad7fcae56fea10170051a4c96a9e7cc1e5568290376595",
+    "analysis/network_coincidence.py": "8e8afe71e29b20ce34507329f478205845114da73e30ca5afe24d6a2ba0810d2",
+    "analysis/network_status.py": "9c095d7279247b8ebb80d5eaa9f5de9472bf96f216a51a9f80868c85f60e00be",
+    "analysis/operator_lanes.py": "fcf2c5ab0619323538dc57eda016ca47ff4bb29b185e37eb6f0915266532784a",
+    "analysis/pd_focus.py": "844a5098d0a9ee5c8a95839542b41d64e847bd4d94721d65ddde1a011a765dfd",
+    "analysis/pd_metrics.py": "bb9b337dbfb8403b0333bfdf9afe3b6a8337f563c469ffb0ee81e7f2a7ae6fc9",
+    "analysis/pd_transfer_summary.py": "9874e7d9c6485fd079c3d032c865968a5562a22ab8ad0f67e3f600dd0663015b",
+    "analysis/pipeline.py": "82192dd7e1b2f73425b04ab74555bb3c2146691a20daa3157c7bb6e554888248",
+    "analysis/rdma_analysis.py": "1bf891c98caa74ecbf955ac9299c9e32e9e3767172d2390c855d757d07248403",
+    "analysis/report_model.py": "f4c34a1ea40e9a174cf1000cd4999098788b3c8d49c94feaf7861f5d635afdec",
+    "analysis/request_activity.py": "ba00709e8680ce619e0d1bb7e89196ea43b1322d9445db8ba97b0e1fefb80586",
+    "analysis/request_context.py": "6896501ce84512e1b2a780ac0ce25a082d74b1e74c66b65bd186b2d746da92c5",
+    "analysis/request_layers.py": "a54bc4a227b9e47e61a41dc9797ab787393f651a0d03522d2730d28cf55dae25",
+    "analysis/role_diagnostics.py": "1feb715ec6a0659e0c74fbc23e78696cd9c721dbe4ba5a30a393a24f7e78d5f5",
+    "analysis/roofline.py": "f4aeb95cd4351d7b9c2687e2489a13d09d201978526a1ba3d73c2ffe43c9efb3",
+    "analysis/run_analysis.py": "94d08707901a51250a58a9ce0609db24e0a41d369fa7cdae3cafc8dbf3d81d6c",
+    "analysis/sample_data.py": "f2cb15d4340d34da5af1951c460c9fac941bb57c858dfccdb6d91c8a0eeafb5b",
+    "analysis/system_diagnostics.py": "570d5da2dba4bb8c07265879e592f6d0034d428c8eaca40e51241ee44ab55fa7",
+    "analysis/transfer_timeline.py": "3c633845c84c4b81a6b3903ca39de85bdd6870986e1d65910669d9065a4702f6",
+    "capture/__init__.py": "f02df8371fd90411d636ec6ed23ebccde81f54bc3e69fa68e2bc432612679cdc",
+    "capture/aiperf_stages.py": "0c6673a0346ba01885813b56ee4619ed072ab2bcb7cee5d6ed8f491be3b49f6c",
+    "capture/archiver.py": "56d00e6480cab6e7fe6405bb0151f0388ba7c8de88fefc3a4b27e18431c2aeba",
+    "capture/collectors.py": "1bdc01e890a56cf4908f3ce5beec751bad1fe67b01710e0fc1162c500de0eab1",
+    "capture/direct.py": "6606f3e7d4d1b6f49c1a33da09b77781839d421095491fbb87e5b123aabc25c6",
+    "capture/drain.py": "73179ab79e85c7eed3d45eaf5b5742f4f63497d6e92b09250ae91bfdde3d1bf5",
+    "capture/engine_control.py": "c0d901af2683824f9200d2bc2bc2a13f1bb09a5ca46afc99a46f88d9ec179763",
+    "capture/lifecycle.py": "56f46370a6dec8e82ea9c325e3d97b74e495199c2c93cacf7af93b293e9b43b3",
+    "capture/native_benchmark.py": "62c64136bac835bde99ad8aba2c23cac50dc9761382aa3cd07dea6720a4fdc18",
+    "capture/shell_benchmark.py": "2a003b5329b5f1a38e286a4342a6c24ec33b2885a80ea22e57c5b17d57ba7353",
+    "capture/store_state.py": "8329348ca4ea1e981a172e0b02452511a41757c17e62144adf4400425f7bbaad",
+    "capture/workload.py": "9c83a3a53290e28b99445fb419156f6bef5d6ae7197cf578b927729edd46534b",
+    "cli/__init__.py": "bce577ff8c06182a7414fbf0a6cde48645a988134476d5f59e0a53dae710abff",
+    "cli/__main__.py": "a8882e80740b1b2ab7c6efe4bf6edb770d64566595796c44c8a429c400afa286",
+    "cli/capture_entry.py": "df66e36a30e2289e5bf40e071e3ca3a571ac1325645729d47848a45bda80ff81",
+    "cli/commands.py": "d774c42b6b5f0d610e5161494dcdec23a4e620e2c02a79b6f5eb5b537d1bce5c",
+    "cli/run_experiment.py": "d73f57140fba4863c7916841184514454413f89add5b9348678f9f53e9c750d5",
+    "compare/__init__.py": "63ae8d889f9dfe439fef1b797cd557fe557c6097f41c5286f4b96e731ce9f9db",
+    "compare/breakeven.py": "783c342bcc4c76bed7947bb0289d89e61690853a6e35b892e4ab08eda68e870a",
+    "compare/comparison.py": "aa4e91ee8fea1ae1db8390a0410afd74001f43f0b539da73ab544edb6cc147b9",
+    "compare/comparison_html.py": "baa71e6f1ba2c10d0c81757fee24c44f47d805ed1b749c84f9e7b479ac577b24",
+    "compare/output.py": "1eb75ff8155dc8d641561283ab3b519d906e244cfcae011bc25f5847245f7535",
+    "config/__init__.py": "41c04706865f09c9a868b85d9f519de2394efd2210577a5d75ad5e4e26476da5",
+    "config/archive_format.py": "48fd4e6465bf57a9f27398e139ba5374b417fc6f84cd152984afa463b7d0c58f",
+    "config/archive_layout.py": "e6a4f35beaafc369f94f04a8fd99aba5997b1c488318a89722334a5dc37063bd",
+    "config/baseline_archiver.py": "4a1b7e2345195dbd7b42b40d00fce473628fed934f859c19595a5bedeb5e569d",
+    "config/cluster_topology.py": "7c0f08cc9fe5d381ee277d3a76999e5efddf2c2307fad74be0585f9796e4274a",
+    "config/experiment.py": "e85d57db2390aa6b30ef54986725cc6ab0243bb4ddb93da8b83c0e40ddb6e34d",
+    "config/experiment_config.py": "c4bea43dfa7168511a17457c3733e9af1cf4221ec8b845f4aca48af948330b67",
+    "config/layer_rules.py": "50b68e67daab32420f10f461b5214ae3b135b1a27327260ee7f9cc3fffaa6c90",
+    "config/layout.py": "6eef169dfa8f744dbdfc43f02420a6f756287dedbf9e25fdd747b29d7be03458",
+    "config/roofline_inputs.py": "919e7b1b49e716459a6c38e6424741acffeaee7b5c7899168e33544224c3c7e6",
+    "config/schema.py": "3fa214edae3de34b948b1a1c462814c1236d0bb70e87d95df52442a2837c9c0d",
+    "config/settings.py": "6635f6ba0e3844b8fd7bd4134a2ae4107ac5291355799374f54bb979143c0c2f",
+    "config/store_config.py": "76abd58426a3d7de76e05f491a10bbb214cc3cfef7694fa87568bfa9fcf72706",
+    "core/__init__.py": "dd7790035e22a9b85d9112b32ef9291fbfd2591e5ef8a6aeb1d933ffd1dc0f38",
+    "core/aiperf_cli.py": "b208de5f1ce41a0b11f229cc20288c12e5c3b5244534a06d62facfeac24efe21",
+    "core/assets.py": "a735aa7d646785720e3177441901cf64408de8011489c7dc91c165383f0c5dd1",
+    "core/clock.py": "8ec4eb52bd5caf724658825d02f00028ab5ec4f156f352cf23dea3c132648191",
+    "core/cluster_clock.py": "e689e65ab3fbc45036f6118f8cb260f506a8d14940fa6cb1dbdd9ca3bc8ac2dc",
+    "core/http_pool.py": "421e0334a59862fc7f40101905c9c679e6ca0ab0f0228035555dd4fe97f2b008",
+    "core/intervals.py": "d639d139b66f7f5974d375a72e60429f1adbaaff74cf5c7d0161b8a45a0da505",
+    "core/io.py": "89a6bc970db92a2ea02c8086a45e62d4684894d78985b7c5b0b4c007428573ff",
+    "core/stats.py": "a0a5fab4e87b5061695d8925937884ec8d53fbf2778efedfbb10b72a9bffb270",
+    "core/units.py": "9786c61f39e401ccfd004ba7f30a1f60e9035947ce8ad2e6aca9a46c356f156f",
+    "core/versions.py": "9b7277ae3acb82fb3cef1d7582a77b05f7092314acae6025dc11545d1d3c448a",
+    "formats/__init__.py": "4a2e3a1d1201f2eb9978384c3e4ee0d9ae067f40a8c2b48d00c5cf41002ad93a",
+    "formats/copy_threads.py": "4aefd4f7770c09ddc7f963fff540e474a2113ca4de6655191c34fe5448391cf3",
+    "formats/frame_fields.py": "c38a617aca6bd1693ef197f333070454b04e435bbda3a6fc7fe990397645573f",
+    "formats/metric_capture.py": "10aaa2f435a77a30eb43606a5073f050595b3b3ae0d1b4397632a6dfd82e7095",
+    "formats/metric_families.py": "d04977606078e6f0afbb32177a08669ff6dea5e69d45dabd38c6f5c996862738",
+    "formats/native_counters.py": "264165d00bc5cf217da86ad287000fefe5c9949291e0ab5293225669b8865fc7",
+    "formats/native_trace.py": "38f5c59c1249a5c7950bc29511c5a2ededba1faf2acd957a57722498529352d8",
+    "ingest/__init__.py": "43791794f86970bcb2ca1c9567c763bf62e4ab396c41ff5fdb681e37c98ba220",
+    "ingest/archive_devices.py": "198c5066d9ca1d3b0533582e1a585fb9943b4d4ff2e2f79abb0f3a0f6f42d3de",
+    "ingest/archive_model.py": "77f357fc1c1656483218aad44f609e27abcbe3dcaf33bac7fd78bc14b388a540",
+    "ingest/archive_topology.py": "70b6c7d6513a07a8e092bcfb4ff6c1e8d11478d3df0c719ed8556310893e799b",
+    "ingest/benchmark_report.py": "ccbf004399f6f785fc204aa4dc442efe8669d7d0b614dbf6be0008c155b5ddfa",
+    "ingest/cluster_logs.py": "808ddfa36733b514bb4997eb0093b5fc9ba17ad686b2c66e381e7e93231accd6",
+    "ingest/cluster_reader.py": "5484b55ebee0d31a8fdf31f06fad797a3510a71a3b829f608d4db02ac3c49b43",
+    "ingest/collector_analysis.py": "536937639ae4439e5a8bf7003cb4733511850a9fcbfcecfc388a34ab4f51c640",
+    "ingest/diagnostics.py": "5db59b0a22664fb58185ccd4b598cea60a867626c6e0aff1264f82a877d4435a",
+    "ingest/direct_reader.py": "f8988a6d40d5ec190d07ef9d5bd1662b76915f7467591461203b836be2fd46e6",
+    "ingest/endpoint_evidence.py": "26ee35d77eeab14bd0ce0b23ded1b598f8685e82fbcb2c7004e53d35291088e0",
+    "ingest/histograms.py": "cfc37d4bdecdcfd6919a8527fe072c0cc301f4b8ff240d3d2f87e93101b4a171",
+    "ingest/native_layers.py": "e9df8ce41170bae93e7d43ad653d785b99a65709eaf5e040a0e4cdbe4e85f7dd",
+    "ingest/native_tables.py": "cee0e14bc9ffd0a07cc10b488817525a72aa179320b8a6e9f9b072dff8f79901",
+    "ingest/native_trace_reader.py": "b7ee553941039c10e94762bd86270c634487a4aeb73e8109b9e15f83892cc52f",
+    "ingest/rank_activity.py": "08e8d3c00feeaee5e20add24848d7eeb50165fe023115d29552e8480d2b82364",
+    "ingest/readers.py": "d4c9873c0df3287659e49571e233c4844ad313582e71a6fdefc2081ace9fc5a6",
+    "ingest/request_evidence.py": "2227da9ff268cb598e36df830d0b057cdce1754408d895246870396fd36ef028",
+    "ingest/role_archive.py": "57d613466b163d1ffeb563384faa0dfaee2679b9294c4ac8ae2cd582bf4492f6",
+    "ingest/role_reader.py": "078f2ad1397f2798a0973f0f9a1e2a5c062bab2c38100ae788ecfe48e41f7393",
+    "ingest/run_ir.py": "1515486deaf923684082efbcc1945cdf3b7aa8e69e45e14ac7038f4ef299951c",
+    "ingest/sample_windows.py": "457edbe8e4020db4f4b43fd6e6c90067760a233dc01d9b37d38b8f046c802c14",
+    "ingest/system_windows.py": "7f0573b90a2910071f5faee74a9565bd3ff2d462c4d3608b613580f1b540a325",
+    "ingest/table_archive.py": "255f16e6cb281c4bbd858cd3cc027a67ffe3708cd992d8f29d3d5462b8f7c723",
+    "ingest/timeline.py": "4b647fd4265d0a613e48a82185ffaa583e26f84d78cceea34d1bf035c5323860",
+    "ingest/trace_projection.py": "2280f7f7aaa8440221118ace40c4bb46bb324ecc48ca04d6cddf7a78fc9c6333",
+    "probes/__init__.py": "9662241fb97f5ae4f17e8b3b18fc6537b8284f46fc6a0cff82dbb54df9be4642",
+    "probes/capabilities.py": "0f9bfdfb9c508f472fdc7cf6c168cb876d64b0f6ac19c854c476cd34b3593604",
+    "probes/hccn.py": "14a956bcbe24c21286ccb5d08266ab188dcfc99b9f6ca45d7ab0978e000ba0d5",
+    "probes/log_capture.py": "02a092d8bf174a8777e3e1092c6b867144086a301e2de2d0f344ac8406e90063",
+    "probes/mlx5.py": "483958fd31cbb4cb109b03c185ef37c699322bf7dc244559c9d7f888d46c49dc",
+    "probes/mooncake.py": "6cfc4210a3b2969d3d784b36f22d834fdd7065d19cda4898ace8f682a8e2fb94",
+    "reporting/__init__.py": "02de87bf30375d37334a0586c9c44d00e98a065c4402b97af12100c4ce416c4c",
+    "reporting/activity_export.py": "c058a001aeb564d8ed62afaaf11910111951e4dc5481977119203e357df4e83b",
+    "reporting/html_report.py": "9c24701b83e799def6ef810ea08e276b0f9e60dccf6ec63aea9755318c2f697a",
+    "reporting/insight_export.py": "926fd79f9a8a84df12aa95e8605964e04b12235d26e4b100a18de8f1f322c9e9",
+    "reporting/io_plots.py": "18ca86b93904720a0d0da6eb8d3acf39e69bc55752bacfd27337776fe37af19d",
+    "reporting/layer_report.py": "308c3c14390d94b7592155b9754638d255f4865ff4347d59b380324e1d37b46f",
+    "reporting/network_export.py": "cbb3cbc14bf14fd1fe03aa59e0898808a3c824500cab2a010ca2f35847c3ee2c",
+    "reporting/network_view.py": "47136e97ec9cf7dfcf17156530de6ba54d2b1497f34e44e02dce04c44b0ccdbb",
+    "reporting/packet_plots.py": "83ebca06c7b4f6d7d709a269c8a15d9a34c4bc6042eaa291a4f22e18dae76392",
+    "reporting/pd_transfer.py": "adfe620713f0f1c2b194ea0cad0021ab593c6b1ac4e58b2983dd25fe18f50397",
+    "reporting/plot_output.py": "bde2a1c2351ea633192fed8fbfacdde87ece9ad0fa7626a565615142ef80914f",
+    "reporting/readable_csv.py": "15f482ccf65ac0e4d87197d9d890b1330f889b89e32224a9ad880ad7357ac77c",
+    "reporting/receipt.py": "1b927ddcbd9f23f51cccc85a1cb2058d6bbff994fcec098dfd68c9dc3e9aa1af",
+    "reporting/renderer.py": "6370c589a3482b27875b76c74baec5183a6b4ff6bc0113c9eefa1badfe42932c",
+    "reporting/report_paths.py": "1a88c560ddfcd0c3a297d8c0ba47b2ca1765501492ed307523b00f4d841646a8",
+    "reporting/report_tables.py": "3d8b7442db1bdb1750c335aa45739f0a01f96185aece0fc2f18aaf977d56a9dd",
+    "reporting/request_plot.py": "d37b15949c8cd80daf23878c05e9704e0fd41a51aecc6840e50bcd09e72d9db3",
+    "reporting/role_trace_export.py": "b97be65eae33ff44d6a9bd649c83ff07633428e2c3c11c54c19c5442aad5347a",
+    "reporting/sample_plots.py": "d8b8057bbb0dc0793f11ffc2730db669b120abddf862135a9de5d2de1d0908d7",
+    "reporting/traffic_bars.py": "bfb167bfb7c8a817087829457fd27f52fe64ee678ec33d171144cb35367e2044",
+    "reporting/traffic_plots.py": "7ba4cf0cd83a6a993f92a92eaaff8354558a056be750fd1cce409e8f0926bda5",
+    "reporting/workbook.py": "ec33c901e9901e0971833f2456a39afaa08edaa57c10ca4c075a6e3c156def33",
+    "tools/__init__.py": "53dd985b0d19bf5281fc7cba1b9d1fadff98dc49f9a8cbcf989e611f624f1ac7",
+    "tools/te_bench.py": "b26078d986d1c2b6d76b5e49bd4e0c448b834faa4e7e06a4a6400d0e7ca02f0d",
+    "tools/te_device.py": "6ea7f04180fd889d7359f0d821589d3fb5aaa908e5c0d44510c59d5c356c2747",
+    "tools/te_report.py": "d121eb4d69e7517a3e21863c237cab52ea38916b36d2b947cd31c1afc5494df8",
+    "tools/te_workload.py": "0734f3b6bc778233c4ea492a0d2297a3c5cef82daf9de7a29e9bf2fac133492f",
+    "workflow.py": "f62dc78f2612764bfaf20f0eb4c6e8fa1fb50a1cd18b518a8a511cb354408280"
+  },
+  "model_files_sha256": {
+    "tokenizer.json": "c90dfa01249db1be4245780a052ede752e1361c612ac6d08e2bdada7d599476b",
+    "config.json": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879"
+  },
+  "model_config_sha256": "8be45ce0476004a3f529fd896115a4a2e800a129ad2d3ec05b16050f52e21879",
+  "native_aiperf": true,
+  "store": {
+    "path": "/share/z00994263/ucm-store",
+    "configured_condition": "cold",
+    "before": {
+      "path": "/share/z00994263/ucm-store",
+      "exists": true,
+      "entries": 8337,
+      "files": 139,
+      "dirs": 8198,
+      "bytes": 351112280,
+      "newest_ns": 1797582143566652121,
+      "oldest_ns": 1797561889182278897,
+      "truncated": false,
+      "error": null
+    },
+    "condition": "warm",
+    "start": "populated",
+    "condition_confirmed": false,
+    "previous": null
+  },
+  "placement": {
+    "instances": {
+      "f948974f2acb": {
+        "role": "prefill",
+        "url": "http://7.248.102.81:7100",
+        "host": "node-p",
+        "log": "/share/z00994263/logs/ucm/P/prefill.7100.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "a7c83ccb4274": {
+        "role": "prefill",
+        "url": "http://7.248.102.81:7101",
+        "host": "node-p",
+        "log": "/share/z00994263/logs/ucm/P/prefill.7101.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "edce359d384a": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7100",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7100.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "ed94e660fbce": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7101",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7101.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "e60ecb19fc5f": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7102",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7102.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "2901d98aa55e": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7103",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7103.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "fb1c4c7383f7": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7104",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7104.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "710c2df34b33": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7105",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7105.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "4742d3551d32": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7106",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7106.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      },
+      "0cf791488f85": {
+        "role": "decode",
+        "url": "http://7.248.102.82:7107",
+        "host": "node-d",
+        "log": "/share/z00994263/logs/ucm/D/decode.7107.log",
+        "trace_dirs": [],
+        "metrics_endpoints": {}
+      }
+    },
+    "endpoints": {
+      "http://7.248.102.81:7100/metrics": {
+        "kind": "prometheus",
+        "role": "prefill",
+        "instances": [
+          "f948974f2acb"
+        ],
+        "path": "raw/metrics/0/prometheus/prefill.jsonl"
+      },
+      "http://7.248.102.81:7101/metrics": {
+        "kind": "prometheus",
+        "role": "prefill",
+        "instances": [
+          "a7c83ccb4274"
+        ],
+        "path": "raw/metrics/1/prometheus/prefill.jsonl"
+      },
+      "http://7.248.102.82:7100/metrics": {
+        "kind": "prometheus",
+        "role": "decode",
+        "instances": [
+          "edce359d384a"
+        ],
+        "path": "raw/metrics/2/prometheus/decode.jsonl"
+      },
+      "http://7.248.102.82:7101/metrics": {
+        "kind": "prometheus",
+        "role": "decode",
+        "instances": [
+          "ed94e660fbce"
+        ],
+        "path": "raw/metrics/3/prometheus/decode.jsonl"
+      },
+      "http://7.248.102.82:7102/metrics": {
+        "kind": "prometheus",
+        "role": "decode",
+        "instances": [
+          "e60ecb19fc5f"
+        ],
+        "path": "raw/metrics/4/prometheus/decode.jsonl"
+      },
+      "http://7.248.102.82:7103/metrics": {
+        "kind": "prometheus",
+        "role": "decode",
+        "instances": [
+          "2901d98aa55e"
+        ],
+        "path": "raw/metrics/5/prometheus/decode.jsonl"
+      },
+      "http://7.248.102.82:7104/metrics": {
+        "kind": "prometheus",
+        "role": "decode",
+        "instances": [
+          "fb1c4c7383f7"
+        ],
+        "path": "raw/metrics/6/prometheus/decode.jsonl"
+      },
+      "http://7.248.102.82:7105/metrics": {
+        "kind": "prometheus",
+        "role": "decode",
+        "instances": [
+          "710c2df34b33"
+        ],
+        "path": "raw/metrics/7/prometheus/decode.jsonl"
+      },
+      "http://7.248.102.82:7106/metrics": {
+        "kind": "prometheus",
+        "role": "decode",
+        "instances": [
+          "4742d3551d32"
+        ],
+        "path": "raw/metrics/8/prometheus/decode.jsonl"
+      },
+      "http://7.248.102.82:7107/metrics": {
+        "kind": "prometheus",
+        "role": "decode",
+        "instances": [
+          "0cf791488f85"
+        ],
+        "path": "raw/metrics/9/prometheus/decode.jsonl"
+      },
+      "http://7.248.102.81:2999/metrics": {
+        "kind": "proxy",
+        "role": "proxy",
+        "instances": [],
+        "proxy": true,
+        "path": "raw/metrics/10/proxy/proxy.jsonl"
+      }
+    },
+    "logs": {
+      "raw/logs/proxy.log": {
+        "instances": [],
+        "proxy": true,
+        "source": "/share/z00994263/logs/ucm/proxy/proxy.log"
+      },
+      "raw/logs/f948974f2acb.log": {
+        "instances": [
+          "f948974f2acb"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/P/prefill.7100.log"
+      },
+      "raw/logs/a7c83ccb4274.log": {
+        "instances": [
+          "a7c83ccb4274"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/P/prefill.7101.log"
+      },
+      "raw/logs/edce359d384a.log": {
+        "instances": [
+          "edce359d384a"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/D/decode.7100.log"
+      },
+      "raw/logs/ed94e660fbce.log": {
+        "instances": [
+          "ed94e660fbce"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/D/decode.7101.log"
+      },
+      "raw/logs/e60ecb19fc5f.log": {
+        "instances": [
+          "e60ecb19fc5f"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/D/decode.7102.log"
+      },
+      "raw/logs/2901d98aa55e.log": {
+        "instances": [
+          "2901d98aa55e"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/D/decode.7103.log"
+      },
+      "raw/logs/fb1c4c7383f7.log": {
+        "instances": [
+          "fb1c4c7383f7"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/D/decode.7104.log"
+      },
+      "raw/logs/710c2df34b33.log": {
+        "instances": [
+          "710c2df34b33"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/D/decode.7105.log"
+      },
+      "raw/logs/4742d3551d32.log": {
+        "instances": [
+          "4742d3551d32"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/D/decode.7106.log"
+      },
+      "raw/logs/0cf791488f85.log": {
+        "instances": [
+          "0cf791488f85"
+        ],
+        "proxy": false,
+        "source": "/share/z00994263/logs/ucm/D/decode.7107.log"
+      }
+    }
+  },
+  "proxy_log_clock": [
+    {
+      "monotonic_ns": 4130566627975734,
+      "unix_ns": 1797582146958569202,
+      "uncertainty_ns": 270
+    },
+    {
+      "monotonic_ns": 4130698453171982,
+      "unix_ns": 1797582278783765625,
+      "uncertainty_ns": 455
+    }
+  ],
+  "measurement_start_ns": 1797582147265968069,
+  "capture_start_ns": 1797582147265968069,
+  "workload_started_ns": 1797582147265969569,
+  "capture_end_ns": 1797582278565162636,
+  "sources": {
+    "raw/logs/proxy.log": {
+      "status": "done",
+      "size": 0
+    },
+    "raw/logs/f948974f2acb.log": {
+      "status": "done",
+      "size": 165119
+    },
+    "raw/logs/a7c83ccb4274.log": {
+      "status": "done",
+      "size": 77320
+    },
+    "raw/logs/edce359d384a.log": {
+      "status": "done",
+      "size": 6139
+    },
+    "raw/logs/ed94e660fbce.log": {
+      "status": "done",
+      "size": 1612
+    },
+    "raw/logs/e60ecb19fc5f.log": {
+      "status": "done",
+      "size": 1612
+    },
+    "raw/logs/2901d98aa55e.log": {
+      "status": "done",
+      "size": 1612
+    },
+    "raw/logs/fb1c4c7383f7.log": {
+      "status": "done",
+      "size": 1612
+    },
+    "raw/logs/710c2df34b33.log": {
+      "status": "done",
+      "size": 1612
+    },
+    "raw/logs/4742d3551d32.log": {
+      "status": "done",
+      "size": 1612
+    },
+    "raw/logs/0cf791488f85.log": {
+      "status": "done",
+      "size": 1612
+    },
+    "raw/metrics/0/prometheus/prefill.jsonl": {
+      "status": "partial",
+      "samples": 26,
+      "failures": 2,
+      "last_error": "[Errno 111] Connection refused",
+      "complete_scrapes": 1
+    },
+    "raw/metrics/1/prometheus/prefill.jsonl": {
+      "status": "partial",
+      "samples": 27,
+      "failures": 1,
+      "last_error": "[Errno 111] Connection refused",
+      "complete_scrapes": 1
+    },
+    "raw/metrics/2/prometheus/decode.jsonl": {
+      "status": "done",
+      "samples": 28,
+      "failures": 0,
+      "last_error": null,
+      "complete_scrapes": 2
+    },
+    "raw/metrics/3/prometheus/decode.jsonl": {
+      "status": "done",
+      "samples": 28,
+      "failures": 0,
+      "last_error": null,
+      "complete_scrapes": 2
+    },
+    "raw/metrics/4/prometheus/decode.jsonl": {
+      "status": "done",
+      "samples": 28,
+      "failures": 0,
+      "last_error": null,
+      "complete_scrapes": 2
+    },
+    "raw/metrics/5/prometheus/decode.jsonl": {
+      "status": "done",
+      "samples": 28,
+      "failures": 0,
+      "last_error": null,
+      "complete_scrapes": 2
+    },
+    "raw/metrics/6/prometheus/decode.jsonl": {
+      "status": "done",
+      "samples": 28,
+      "failures": 0,
+      "last_error": null,
+      "complete_scrapes": 2
+    },
+    "raw/metrics/7/prometheus/decode.jsonl": {
+      "status": "done",
+      "samples": 28,
+      "failures": 0,
+      "last_error": null,
+      "complete_scrapes": 2
+    },
+    "raw/metrics/8/prometheus/decode.jsonl": {
+      "status": "done",
+      "samples": 28,
+      "failures": 0,
+      "last_error": null,
+      "complete_scrapes": 2
+    },
+    "raw/metrics/9/prometheus/decode.jsonl": {
+      "status": "done",
+      "samples": 28,
+      "failures": 0,
+      "last_error": null,
+      "complete_scrapes": 2
+    },
+    "raw/metrics/10/proxy/proxy.jsonl": {
+      "status": "done",
+      "samples": 28,
+      "failures": 0,
+      "last_error": null,
+      "complete_scrapes": 2
+    }
+  },
+  "finished_ns": 1797582278784518375
+}

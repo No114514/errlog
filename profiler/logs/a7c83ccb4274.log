@@ -1,0 +1,535 @@
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+(EngineCore_DP1 pid=41091) INFO 12-18 08:24:03 [shm_broadcast.py:878] No available shared memory broadcast block found in 60 seconds. This typically happens when some processes are hanging or doing some time-consuming work (e.g. compilation, weight/kv cache quantization).
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223] WorkerProc hit an exception.
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223] Traceback (most recent call last):
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 1211, in _execute_worker_rpc
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     output = func(*args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 107, in wrapper
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return dummy_batch_fn(self, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/worker.py", line 1398, in execute_dummy_batch
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     self.model_runner._dummy_run(num_tokens, uniform_decode=True, skip_gdn_state_update=True)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 57, in wrapper
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     result = fn(self, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 1401, in _dummy_run
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     output = super()._dummy_run(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 55, in wrapper
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return fn(self, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 966, in _dummy_run
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     self.execute_model(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 78, in wrapper
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return execute_model_fn(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 830, in execute_model
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     output = super().execute_model(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/ucm/integration/vllm/patch/v0230/vllm/v2_preemption_order_patch.py", line 47, in patched_execute_model
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return original_execute_model(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 1894, in execute_model
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     batch_desc, dp_sync_state = dispatch_cg_and_sync_dp(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/patch/worker/patch_model_runner.py", line 35, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return _dispatch_cg_and_sync_dp(cudagraph_manager, num_reqs, num_tokens, uniform_token_count, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 339, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return sync_cudagraph_and_dp_padding(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 80, in sync_cudagraph_and_dp_padding
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     get_dp_group().cpu_all_reduce_(tensor)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/parallel_state.py", line 1387, in cpu_all_reduce_
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return cpu_all_reduce_(tensor, self.cpu_group, self.cpu_timeout)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/utils.py", line 112, in cpu_all_reduce_
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     recv_work.wait(timeout)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223] RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [7.248.102.81]:8576
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223] Traceback (most recent call last):
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 1211, in _execute_worker_rpc
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     output = func(*args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 107, in wrapper
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return dummy_batch_fn(self, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/worker.py", line 1398, in execute_dummy_batch
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     self.model_runner._dummy_run(num_tokens, uniform_decode=True, skip_gdn_state_update=True)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 57, in wrapper
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     result = fn(self, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 1401, in _dummy_run
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     output = super()._dummy_run(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 55, in wrapper
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return fn(self, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 966, in _dummy_run
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     self.execute_model(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 78, in wrapper
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return execute_model_fn(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 830, in execute_model
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     output = super().execute_model(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/ucm/integration/vllm/patch/v0230/vllm/v2_preemption_order_patch.py", line 47, in patched_execute_model
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return original_execute_model(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 1894, in execute_model
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     batch_desc, dp_sync_state = dispatch_cg_and_sync_dp(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/patch/worker/patch_model_runner.py", line 35, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return _dispatch_cg_and_sync_dp(cudagraph_manager, num_reqs, num_tokens, uniform_token_count, *args, **kwargs)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 339, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return sync_cudagraph_and_dp_padding(
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 80, in sync_cudagraph_and_dp_padding
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     get_dp_group().cpu_all_reduce_(tensor)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/parallel_state.py", line 1387, in cpu_all_reduce_
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     return cpu_all_reduce_(tensor, self.cpu_group, self.cpu_timeout)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/utils.py", line 112, in cpu_all_reduce_
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223]     recv_work.wait(timeout)
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223] RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [7.248.102.81]:8576
+(Worker_DP1_PCP2_EP6 pid=41297) ERROR 12-18 08:24:26 [multiproc_executor.py:1223] 
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] WorkerProc hit an exception.
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] Traceback (most recent call last):
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 1211, in _execute_worker_rpc
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = func(*args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 107, in wrapper
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return dummy_batch_fn(self, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/worker.py", line 1398, in execute_dummy_batch
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.model_runner._dummy_run(num_tokens, uniform_decode=True, skip_gdn_state_update=True)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 57, in wrapper
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     result = fn(self, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 1401, in _dummy_run
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super()._dummy_run(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 55, in wrapper
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return fn(self, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 966, in _dummy_run
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.execute_model(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 78, in wrapper
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return execute_model_fn(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 830, in execute_model
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super().execute_model(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/ucm/integration/vllm/patch/v0230/vllm/v2_preemption_order_patch.py", line 47, in patched_execute_model
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return original_execute_model(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 1894, in execute_model
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     batch_desc, dp_sync_state = dispatch_cg_and_sync_dp(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/patch/worker/patch_model_runner.py", line 35, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return _dispatch_cg_and_sync_dp(cudagraph_manager, num_reqs, num_tokens, uniform_token_count, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 339, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return sync_cudagraph_and_dp_padding(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 80, in sync_cudagraph_and_dp_padding
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     get_dp_group().cpu_all_reduce_(tensor)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/parallel_state.py", line 1387, in cpu_all_reduce_
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return cpu_all_reduce_(tensor, self.cpu_group, self.cpu_timeout)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/utils.py", line 112, in cpu_all_reduce_
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     recv_work.wait(timeout)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [7.248.102.81]:24463
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] Traceback (most recent call last):
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 1211, in _execute_worker_rpc
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = func(*args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 107, in wrapper
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return dummy_batch_fn(self, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/worker.py", line 1398, in execute_dummy_batch
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.model_runner._dummy_run(num_tokens, uniform_decode=True, skip_gdn_state_update=True)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 57, in wrapper
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     result = fn(self, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 1401, in _dummy_run
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super()._dummy_run(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 55, in wrapper
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return fn(self, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 966, in _dummy_run
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.execute_model(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 78, in wrapper
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return execute_model_fn(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 830, in execute_model
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super().execute_model(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/ucm/integration/vllm/patch/v0230/vllm/v2_preemption_order_patch.py", line 47, in patched_execute_model
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return original_execute_model(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 1894, in execute_model
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     batch_desc, dp_sync_state = dispatch_cg_and_sync_dp(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/patch/worker/patch_model_runner.py", line 35, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return _dispatch_cg_and_sync_dp(cudagraph_manager, num_reqs, num_tokens, uniform_token_count, *args, **kwargs)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 339, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return sync_cudagraph_and_dp_padding(
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 80, in sync_cudagraph_and_dp_padding
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     get_dp_group().cpu_all_reduce_(tensor)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/parallel_state.py", line 1387, in cpu_all_reduce_
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return cpu_all_reduce_(tensor, self.cpu_group, self.cpu_timeout)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/utils.py", line 112, in cpu_all_reduce_
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     recv_work.wait(timeout)
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [7.248.102.81]:24463
+(Worker_DP1_PCP1_EP5 pid=41296) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] 
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] WorkerProc hit an exception.
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] Traceback (most recent call last):
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 1211, in _execute_worker_rpc
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = func(*args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 107, in wrapper
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return dummy_batch_fn(self, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/worker.py", line 1398, in execute_dummy_batch
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.model_runner._dummy_run(num_tokens, uniform_decode=True, skip_gdn_state_update=True)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 57, in wrapper
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     result = fn(self, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 1401, in _dummy_run
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super()._dummy_run(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 55, in wrapper
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return fn(self, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 966, in _dummy_run
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.execute_model(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 78, in wrapper
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return execute_model_fn(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 830, in execute_model
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super().execute_model(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/ucm/integration/vllm/patch/v0230/vllm/v2_preemption_order_patch.py", line 47, in patched_execute_model
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return original_execute_model(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 1894, in execute_model
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     batch_desc, dp_sync_state = dispatch_cg_and_sync_dp(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/patch/worker/patch_model_runner.py", line 35, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return _dispatch_cg_and_sync_dp(cudagraph_manager, num_reqs, num_tokens, uniform_token_count, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 339, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return sync_cudagraph_and_dp_padding(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 80, in sync_cudagraph_and_dp_padding
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     get_dp_group().cpu_all_reduce_(tensor)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/parallel_state.py", line 1387, in cpu_all_reduce_
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return cpu_all_reduce_(tensor, self.cpu_group, self.cpu_timeout)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/utils.py", line 112, in cpu_all_reduce_
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     recv_work.wait(timeout)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [7.248.102.81]:6058
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] Traceback (most recent call last):
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 1211, in _execute_worker_rpc
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = func(*args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 107, in wrapper
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return dummy_batch_fn(self, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/worker.py", line 1398, in execute_dummy_batch
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.model_runner._dummy_run(num_tokens, uniform_decode=True, skip_gdn_state_update=True)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 57, in wrapper
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     result = fn(self, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 1401, in _dummy_run
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super()._dummy_run(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 55, in wrapper
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return fn(self, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 966, in _dummy_run
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.execute_model(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 78, in wrapper
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return execute_model_fn(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 830, in execute_model
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super().execute_model(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/ucm/integration/vllm/patch/v0230/vllm/v2_preemption_order_patch.py", line 47, in patched_execute_model
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return original_execute_model(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 1894, in execute_model
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     batch_desc, dp_sync_state = dispatch_cg_and_sync_dp(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/patch/worker/patch_model_runner.py", line 35, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return _dispatch_cg_and_sync_dp(cudagraph_manager, num_reqs, num_tokens, uniform_token_count, *args, **kwargs)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 339, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return sync_cudagraph_and_dp_padding(
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 80, in sync_cudagraph_and_dp_padding
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     get_dp_group().cpu_all_reduce_(tensor)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/parallel_state.py", line 1387, in cpu_all_reduce_
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return cpu_all_reduce_(tensor, self.cpu_group, self.cpu_timeout)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/utils.py", line 112, in cpu_all_reduce_
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     recv_work.wait(timeout)
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [7.248.102.81]:6058
+(Worker_DP1_PCP3_EP7 pid=41300) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] 
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] WorkerProc hit an exception.
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] Traceback (most recent call last):
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 1211, in _execute_worker_rpc
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = func(*args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 107, in wrapper
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return dummy_batch_fn(self, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/worker.py", line 1398, in execute_dummy_batch
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.model_runner._dummy_run(num_tokens, uniform_decode=True, skip_gdn_state_update=True)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 57, in wrapper
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     result = fn(self, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 1401, in _dummy_run
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super()._dummy_run(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 55, in wrapper
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return fn(self, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 966, in _dummy_run
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.execute_model(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 78, in wrapper
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return execute_model_fn(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 830, in execute_model
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super().execute_model(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/ucm/integration/vllm/patch/v0230/vllm/v2_preemption_order_patch.py", line 47, in patched_execute_model
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return original_execute_model(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 1894, in execute_model
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     batch_desc, dp_sync_state = dispatch_cg_and_sync_dp(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/patch/worker/patch_model_runner.py", line 35, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return _dispatch_cg_and_sync_dp(cudagraph_manager, num_reqs, num_tokens, uniform_token_count, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 339, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return sync_cudagraph_and_dp_padding(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 80, in sync_cudagraph_and_dp_padding
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     get_dp_group().cpu_all_reduce_(tensor)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/parallel_state.py", line 1387, in cpu_all_reduce_
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return cpu_all_reduce_(tensor, self.cpu_group, self.cpu_timeout)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/utils.py", line 112, in cpu_all_reduce_
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     recv_work.wait(timeout)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [7.248.102.81]:24261
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] Traceback (most recent call last):
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 1211, in _execute_worker_rpc
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = func(*args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 107, in wrapper
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return dummy_batch_fn(self, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/worker.py", line 1398, in execute_dummy_batch
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.model_runner._dummy_run(num_tokens, uniform_decode=True, skip_gdn_state_update=True)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 57, in wrapper
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     result = fn(self, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 1401, in _dummy_run
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super()._dummy_run(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/eplb_utils.py", line 55, in wrapper
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return fn(self, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 966, in _dummy_run
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     self.execute_model(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/observability/runtime_guard/hooks.py", line 78, in wrapper
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return execute_model_fn(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/worker/v2/model_runner.py", line 830, in execute_model
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     output = super().execute_model(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]              ^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/ucm/integration/vllm/patch/v0230/vllm/v2_preemption_order_patch.py", line 47, in patched_execute_model
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return original_execute_model(self, scheduler_output, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/usr/local/python3.12.13/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return func(*args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/model_runner.py", line 1894, in execute_model
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     batch_desc, dp_sync_state = dispatch_cg_and_sync_dp(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm-ascend/vllm_ascend/patch/worker/patch_model_runner.py", line 35, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return _dispatch_cg_and_sync_dp(cudagraph_manager, num_reqs, num_tokens, uniform_token_count, *args, **kwargs)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 339, in dispatch_cg_and_sync_dp
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return sync_cudagraph_and_dp_padding(
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/v1/worker/gpu/dp_utils.py", line 80, in sync_cudagraph_and_dp_padding
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     get_dp_group().cpu_all_reduce_(tensor)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/parallel_state.py", line 1387, in cpu_all_reduce_
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     return cpu_all_reduce_(tensor, self.cpu_group, self.cpu_timeout)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]   File "/vllm-workspace/vllm/vllm/distributed/utils.py", line 112, in cpu_all_reduce_
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223]     recv_work.wait(timeout)
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] RuntimeError: [/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [7.248.102.81]:24261
+(Worker_DP1_PCP0_EP4 pid=41299) ERROR 12-18 08:24:35 [multiproc_executor.py:1223] 
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759] EngineCore encountered a fatal error.
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759] Traceback (most recent call last):
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/vllm-workspace/vllm/vllm/v1/engine/core.py", line 1743, in run_engine_core
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     engine_core.run_busy_loop()
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/vllm-workspace/vllm/vllm/v1/fault_tolerance/engine_core_sentinel.py", line 518, in run_with_fault_tolerance
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     busy_loop_func(self)
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/vllm-workspace/vllm/vllm/v1/engine/core.py", line 2787, in run_busy_loop
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     self.execute_dummy_batch()
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/vllm-workspace/vllm/vllm/v1/engine/core.py", line 1215, in execute_dummy_batch
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     self.model_executor.execute_dummy_batch()
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 457, in execute_dummy_batch
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     self.collective_rpc(
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 590, in collective_rpc
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     return future if non_block else future.result()
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]                                     ^^^^^^^^^^^^^^^
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 121, in result
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     return super().result()
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]            ^^^^^^^^^^^^^^^^
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/usr/local/python3.12.13/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     return self.__get_result()
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]            ^^^^^^^^^^^^^^^^^^^
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/usr/local/python3.12.13/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     raise self._exception
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 141, in _wait_for_response
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     response = self.aggregate(self.get_response())
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]                               ^^^^^^^^^^^^^^^^^^^
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]   File "/vllm-workspace/vllm/vllm/v1/executor/multiproc_executor.py", line 549, in get_response
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759]     raise RuntimeError(
+(EngineCore_DP1 pid=41091) ERROR 12-18 08:24:35 [core.py:1759] RuntimeError: Worker failed with error '[/pytorch/third_party/gloo/gloo/transport/tcp/pair.cc:547] Connection closed by peer [7.248.102.81]:24261', please check the stack trace above for the root cause
+(EngineCore_DP1 pid=41091) INFO 12-18 08:24:35 [multiproc_executor.py:614] [shutdown] Executor: waiting for worker exit count=4
+(Worker_DP1_PCP0_EP4 pid=41299) INFO 12-18 08:24:35 [multiproc_executor.py:978] Parent process exited, terminating worker queues
+(APIServer pid=40875) ERROR 12-18 08:24:35 [async_llm.py:957] AsyncLLM output_handler failed.
+(APIServer pid=40875) ERROR 12-18 08:24:35 [async_llm.py:957] Traceback (most recent call last):
+(APIServer pid=40875) ERROR 12-18 08:24:35 [async_llm.py:957]   File "/vllm-workspace/vllm/vllm/v1/engine/async_llm.py", line 894, in output_handler
+(APIServer pid=40875) ERROR 12-18 08:24:35 [async_llm.py:957]     outputs = await engine_core.get_output_async()
+(APIServer pid=40875) ERROR 12-18 08:24:35 [async_llm.py:957]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=40875) ERROR 12-18 08:24:35 [async_llm.py:957]   File "/vllm-workspace/vllm/vllm/v1/engine/core_client.py", line 1310, in get_output_async
+(APIServer pid=40875) ERROR 12-18 08:24:35 [async_llm.py:957]     raise self._format_exception(outputs) from None
+(APIServer pid=40875) ERROR 12-18 08:24:35 [async_llm.py:957] vllm.v1.engine.exceptions.EngineDeadError: EngineCore encountered an issue. See stack trace (above) for the root cause.
+INFO:     7.248.102.81:54152 - "GET /metrics HTTP/1.1" 200 OK
+(APIServer pid=40875) INFO 12-18 08:24:38 [launcher.py:256] [shutdown] API server: shutdown triggered
+(APIServer pid=40875) INFO 12-18 08:24:38 [launcher.py:269] [shutdown] API server: stopping engine client mode=abort timeout=0s
+(APIServer pid=40875) INFO 12-18 08:24:38 [core_client.py:822] [shutdown] MPClient: start timeout=0s
+(APIServer pid=40875) INFO 12-18 08:24:38 [core_client.py:824] [shutdown] MPClient: stopping engine manager
+(APIServer pid=40875) INFO 12-18 08:24:38 [utils.py:628] [shutdown] Process manager: send sigterm to process EngineCore_DP1
+(APIServer pid=40875) WARNING 12-18 08:24:38 [utils.py:648] [shutdown] Process manager: force killing remaining processes count=1
+(APIServer pid=40875) WARNING 12-18 08:24:38 [utils.py:653] [shutdown] Process manager: force killing remaining process EngineCore_DP1 pid 41091
+(APIServer pid=40875) WARNING 12-18 08:24:38 [system_utils.py:251] [shutdown] force killing sub process VLLM::Worker_DP1_PCP1_EP5 pid 41296
+(APIServer pid=40875) WARNING 12-18 08:24:38 [system_utils.py:251] [shutdown] force killing sub process VLLM::Worker_DP1_PCP2_EP6 pid 41297
+(APIServer pid=40875) WARNING 12-18 08:24:38 [system_utils.py:251] [shutdown] force killing sub process VLLM::Worker_DP1_PCP0_EP4 pid 41299
+(APIServer pid=40875) WARNING 12-18 08:24:38 [system_utils.py:251] [shutdown] force killing sub process VLLM::Worker_DP1_PCP3_EP7 pid 41300
+(APIServer pid=40875) INFO 12-18 08:24:38 [core_client.py:826] [shutdown] MPClient: engine manager stopped
+(APIServer pid=40875) INFO 12-18 08:24:38 [core_client.py:827] [shutdown] MPClient: cleaning up background resources
+(APIServer pid=40875) INFO 12-18 08:24:38 [core_client.py:829] [shutdown] MPClient: complete
+(APIServer pid=40875) INFO 12-18 08:24:38 [launcher.py:278] [shutdown] API server: engine client stopped
+(APIServer pid=40875) INFO 12-18 08:24:38 [launcher.py:281] [shutdown] API server: signalling HTTP server shutdown
+(APIServer pid=40875) INFO 12-18 08:24:38 [launcher.py:304] [shutdown] API server: shutting down FastAPI HTTP server
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
