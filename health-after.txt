@@ -1,0 +1,17 @@
+Snapshot time: 2026-12-18 16:34 +08:00 (after latest failed run)
+
+P 7100: 000   (down)
+P 7101: 000   (down)
+D 7100: 200
+D 7101: 200
+D 7102: 200
+D 7103: 200
+D 7104: 200
+D 7105: 200
+D 7106: 200
+D 7107: 200
+
+proxy /healthcheck:
+{"status":"ok","prefill_instances":2,"decode_instances":8,"request_num":0}
+
+Note: proxy's healthcheck does not actively probe P engines; it still reports 2 prefill instances while both P API servers are down.
